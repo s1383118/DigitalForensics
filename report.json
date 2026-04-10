@@ -1,0 +1,3257 @@
+{
+    "info": {
+        "added": 1775669304.004049, 
+        "started": 1775669304.575756, 
+        "duration": 376, 
+        "ended": 1775669681.343395, 
+        "owner": null, 
+        "score": 3.8, 
+        "id": 12, 
+        "category": "file", 
+        "git": {
+            "head": "13cbe0d9e457be3673304533043e992ead1ea9b2", 
+            "fetch_head": "13cbe0d9e457be3673304533043e992ead1ea9b2"
+        }, 
+        "monitor": "2deb9ccd75d5a7a3fe05b2625b03a8639d6ee36b", 
+        "package": "", 
+        "route": "none", 
+        "custom": null, 
+        "machine": {
+            "status": "stopped", 
+            "name": "win10", 
+            "label": "win10", 
+            "manager": "VirtualBox", 
+            "started_on": "2026-04-08 17:28:24", 
+            "shutdown_on": "2026-04-08 17:34:41"
+        }, 
+        "platform": null, 
+        "version": "2.0.7", 
+        "options": "free=yes"
+    }, 
+    "signatures": [
+        {
+            "families": [], 
+            "description": "Performs some HTTP requests", 
+            "severity": 2, 
+            "ttp": {}, 
+            "markcount": 31, 
+            "references": [], 
+            "marks": [
+                {
+                    "category": "request", 
+                    "ioc": "POST http://go.microsoft.com/fwlink/?LinkID=252669&clcid=0x409", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://tile-service.weather.microsoft.com/en-US/livetile/preinstall?region=US&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?67217a928afe9346", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?e52da42385f1bd0e", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/authrootstl.cab?b91712b263512891", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://c.pki.goog/r/r4.crl", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?a299f463c6027b0c", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBQ3L3%2F%2Fa6ADK8NraY2GXzVaYrHG4AQUb6t%2B2v%2BXQ3LsO2d33oJhNYhHQoUCEzMAAAAFUWohyJgUzPcAAAAAAAU%3D", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAMSWShb0QgOyIAAAAAAAw%3D", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAOQpOPJdxRqZsAAAAAAA4%3D", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://4.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e08d98cb-aa18-4891-a4f4-b1c1361c5396?P1=1775633288&P2=404&P3=2&P4=c%2bJf2tMzdXLOfDijRSBH96WwnS%2bDpf125fTiaqZKNr3dMEqzI2NHfOCejCDYxx%2fdG34aRGwMtI9NdRFdhMQP0g%3d%3d", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://4.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/ac9b589c-5f10-41e1-895d-8cb3c69c7882?P1=1775641528&P2=404&P3=2&P4=AP1IgWyYtlq7MHDUbf3hCzso3MAgbYzvTXHhCL6el4fSBsZTbAOQBbAE5MoqHiuSUKkPxhdzgSxQAYCAJFVMyA%3d%3d", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054492_8da46a4b85a5bdfc1721f1f24f484e486588f201.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054506_a4692936170dd5b7e147a58734d0a705b58ed455.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054499_e0ff2f45b86448e5ec4b57bd16b9cf76fb17b5fb.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45053687_34dc32bd9ac93c5ccde648064be95b130c478f36.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45053686_e44d468ea60ab9b45a7c525558b46a8d4717b760.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054380_3e76748625e336f33a20e15566aebd97ecb2bed8.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054381_07816dd3cfbac40ff4f78c094050081ae1d998f4.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45056995_319ea9a86e44267c815f1998a93f0de70ff17865.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45056889_f10040c810cebc20b5dd54a6cf2e6b5835907208.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45056441_56b5c1af4a689f1f7645701c616a80a1173971f7.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45055885_300083268d68edbeeb2ece748e317c53bbca5ec3.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45055174_4bc74ddd2a95a4f998a4fe1b356c8d0fae0186e8.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45056341_a78e23e2a3b63d300261b41af591c13b177ffc3c.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45055322_af130fbc3ea2550581aff9c0e4c54036a7bbe3b5.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45055782_6d53bb0bcdfaa42a152a40444683f69e43fdb649.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45053786_f7d2807278bca7a955cb4e6b4e838d73401ea78b.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "request", 
+                    "ioc": "GET http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054480_b3d8b49c09dbefae6888415d46a15c5a988df1c9.cab", 
+                    "type": "ioc", 
+                    "description": null
+                }
+            ], 
+            "name": "network_http"
+        }, 
+        {
+            "families": [], 
+            "description": "The binary likely contains encrypted or compressed data indicative of a packer", 
+            "severity": 2, 
+            "ttp": {
+                "T1045": {
+                    "short": "Software Packing", 
+                    "long": "Software packing is a method of compressing or encrypting an executable. Packing an executable changes the file signature in an attempt to avoid signature-based detection. Most decompression techniques decompress the executable code in memory."
+                }
+            }, 
+            "markcount": 1, 
+            "references": [
+                "http://www.forensickb.com/2013/03/file-entropy-explained.html", 
+                "http://virii.es/U/Using%20Entropy%20Analysis%20to%20Find%20Encrypted%20and%20Packed%20Malware.pdf"
+            ], 
+            "marks": [
+                {
+                    "entropy": 7.69886879351562, 
+                    "section": {
+                        "size_of_data": "0x00003000", 
+                        "virtual_address": "0x0000d000", 
+                        "entropy": 7.69886879351562, 
+                        "name": ".rdata", 
+                        "virtual_size": "0x00002e52"
+                    }, 
+                    "type": "generic", 
+                    "description": "A section with a high entropy has been found"
+                }
+            ], 
+            "name": "packer_entropy"
+        }, 
+        {
+            "families": [], 
+            "description": "Communicates with host for which no DNS query was performed", 
+            "severity": 3, 
+            "ttp": {}, 
+            "markcount": 5, 
+            "references": [], 
+            "marks": [
+                {
+                    "host": "109.61.38.38", 
+                    "type": "generic"
+                }, 
+                {
+                    "host": "135.232.92.97", 
+                    "type": "generic"
+                }, 
+                {
+                    "host": "20.189.79.72", 
+                    "type": "generic"
+                }, 
+                {
+                    "host": "23.56.24.63", 
+                    "type": "generic"
+                }, 
+                {
+                    "host": "96.7.102.164", 
+                    "type": "generic"
+                }
+            ], 
+            "name": "nolookup_communication"
+        }, 
+        {
+            "families": [], 
+            "description": "Generates some ICMP traffic", 
+            "severity": 4, 
+            "ttp": {}, 
+            "markcount": 0, 
+            "references": [], 
+            "marks": [], 
+            "name": "network_icmp"
+        }, 
+        {
+            "families": [], 
+            "description": "Connects to IP addresses that are no longer responding to requests (legitimate services will remain up-and-running  usually)", 
+            "severity": 8, 
+            "ttp": {}, 
+            "markcount": 3, 
+            "references": [], 
+            "marks": [
+                {
+                    "category": "dead_host", 
+                    "ioc": "96.7.102.164:80", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "dead_host", 
+                    "ioc": "23.56.24.63:443", 
+                    "type": "ioc", 
+                    "description": null
+                }, 
+                {
+                    "category": "dead_host", 
+                    "ioc": "135.232.92.97:443", 
+                    "type": "ioc", 
+                    "description": null
+                }
+            ], 
+            "name": "dead_host"
+        }
+    ], 
+    "target": {
+        "category": "file", 
+        "file": {
+            "yara": [], 
+            "sha1": "b0bdbebb93abe1c437d9b8f243368ca0de74603a", 
+            "name": "project.exe", 
+            "type": "PE32 executable (GUI) Intel 80386, for MS Windows", 
+            "sha256": "c7d0fa4e911df7241f9385a109ad4814d10fb640bb8151e7d1abeec1065bcacd", 
+            "urls": [], 
+            "crc32": "37C16FCA", 
+            "path": "/home/student/.cuckoo/storage/binaries/c7d0fa4e911df7241f9385a109ad4814d10fb640bb8151e7d1abeec1065bcacd", 
+            "ssdeep": null, 
+            "size": 94208, 
+            "sha512": "c052dd76b90cad8b5d40409d00ef41d3e75439edab7e6cb79d60ec98bd17af172e4e56fa031bf1cd5256d7baa0f6ea13648044da641df90e992f36432fe0d64a", 
+            "md5": "b66ef055f69d2d1a1d8a6f7128cc34a4"
+        }
+    }, 
+    "network": {
+        "tls": [
+            {
+                "server_random": "9cb9792c5f9346005df6a940dcc61962850129908f6a0fe1444f574e47524401", 
+                "session_id": ""
+            }, 
+            {
+                "server_random": "69d61fe05b3cf276de8511a9c8fe21122c64719f509f60f1444f574e47524401", 
+                "session_id": ""
+            }
+        ], 
+        "udp": [
+            {
+                "src": "192.168.56.102", 
+                "dst": "192.168.56.255", 
+                "offset": 443488, 
+                "time": 6.2561609745025635, 
+                "dport": 137, 
+                "sport": 137
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "192.168.56.255", 
+                "offset": 447160, 
+                "time": 132.94118213653564, 
+                "dport": 138, 
+                "sport": 138
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "20.189.79.72", 
+                "offset": 458088, 
+                "time": 4.175530195236206, 
+                "dport": 123, 
+                "sport": 123
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "224.0.0.251", 
+                "offset": 611584, 
+                "time": 4.499730110168457, 
+                "dport": 5353, 
+                "sport": 5353
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "224.0.0.252", 
+                "offset": 612848, 
+                "time": 4.60894513130188, 
+                "dport": 5355, 
+                "sport": 54456
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "224.0.0.252", 
+                "offset": 613028, 
+                "time": 9.268391132354736, 
+                "dport": 5355, 
+                "sport": 62731
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "224.0.0.252", 
+                "offset": 613348, 
+                "time": 9.2708420753479, 
+                "dport": 5355, 
+                "sport": 64671
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "224.0.0.252", 
+                "offset": 613668, 
+                "time": 6.308269023895264, 
+                "dport": 5355, 
+                "sport": 65430
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "239.255.255.250", 
+                "offset": 614338, 
+                "time": 10.508203983306885, 
+                "dport": 3702, 
+                "sport": 52277
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "239.255.255.250", 
+                "offset": 623886, 
+                "time": 7.166409969329834, 
+                "dport": 3702, 
+                "sport": 61704
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "239.255.255.250", 
+                "offset": 632982, 
+                "time": 7.312524080276489, 
+                "dport": 1900, 
+                "sport": 65433
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2003462, 
+                "time": 9.67483401298523, 
+                "dport": 53, 
+                "sport": 52276
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2003768, 
+                "time": 6.9218831062316895, 
+                "dport": 53, 
+                "sport": 53858
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2004472, 
+                "time": 71.3610110282898, 
+                "dport": 53, 
+                "sport": 54011
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2004726, 
+                "time": 109.29061198234558, 
+                "dport": 53, 
+                "sport": 56245
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2005228, 
+                "time": 9.487626075744629, 
+                "dport": 53, 
+                "sport": 57435
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2005707, 
+                "time": 70.80793809890747, 
+                "dport": 53, 
+                "sport": 57499
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2006186, 
+                "time": 62.66685700416565, 
+                "dport": 53, 
+                "sport": 58040
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2006582, 
+                "time": 9.49732518196106, 
+                "dport": 53, 
+                "sport": 58071
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2007065, 
+                "time": 115.20309209823608, 
+                "dport": 53, 
+                "sport": 58399
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2007492, 
+                "time": 8.449287176132202, 
+                "dport": 53, 
+                "sport": 59638
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2007920, 
+                "time": 146.12490105628967, 
+                "dport": 53, 
+                "sport": 60597
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2008226, 
+                "time": 24.40413212776184, 
+                "dport": 53, 
+                "sport": 60988
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2008526, 
+                "time": 11.423315048217773, 
+                "dport": 53, 
+                "sport": 61260
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2008905, 
+                "time": 71.71022915840149, 
+                "dport": 53, 
+                "sport": 62155
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2009284, 
+                "time": 8.507235050201416, 
+                "dport": 53, 
+                "sport": 62391
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2009629, 
+                "time": 116.0991439819336, 
+                "dport": 53, 
+                "sport": 62549
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2010118, 
+                "time": 62.501952171325684, 
+                "dport": 53, 
+                "sport": 62707
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2010607, 
+                "time": 7.5617921352386475, 
+                "dport": 53, 
+                "sport": 63009
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2011500, 
+                "time": 33.2597770690918, 
+                "dport": 53, 
+                "sport": 63803
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2011731, 
+                "time": 116.68763303756714, 
+                "dport": 53, 
+                "sport": 65351
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "offset": 2012719, 
+                "time": 4.35710597038269, 
+                "dport": 53, 
+                "sport": 65482
+            }
+        ], 
+        "dns_servers": [
+            "224.0.0.251", 
+            "8.8.8.8"
+        ], 
+        "http": [
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45055174_4bc74ddd2a95a4f998a4fe1b356c8d0fae0186e8.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/d/msdownload/update/others/2026/04/45055174_4bc74ddd2a95a4f998a4fe1b356c8d0fae0186e8.cab", 
+                "data": "GET /d/msdownload/update/others/2026/04/45055174_4bc74ddd2a95a4f998a4fe1b356c8d0fae0186e8.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054499_e0ff2f45b86448e5ec4b57bd16b9cf76fb17b5fb.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/c/msdownload/update/others/2026/04/45054499_e0ff2f45b86448e5ec4b57bd16b9cf76fb17b5fb.cab", 
+                "data": "GET /c/msdownload/update/others/2026/04/45054499_e0ff2f45b86448e5ec4b57bd16b9cf76fb17b5fb.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45056995_319ea9a86e44267c815f1998a93f0de70ff17865.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/d/msdownload/update/others/2026/04/45056995_319ea9a86e44267c815f1998a93f0de70ff17865.cab", 
+                "data": "GET /d/msdownload/update/others/2026/04/45056995_319ea9a86e44267c815f1998a93f0de70ff17865.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://go.microsoft.com/fwlink/?LinkID=252669&clcid=0x409", 
+                "user-agent": "MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT", 
+                "method": "POST", 
+                "host": "go.microsoft.com", 
+                "version": "1.1", 
+                "path": "/fwlink/?LinkID=252669&clcid=0x409", 
+                "data": "POST /fwlink/?LinkID=252669&clcid=0x409 HTTP/1.1\r\nConnection: Keep-Alive\r\nContent-Type: text/xml; charset=\"UTF-16LE\"\r\nUser-Agent: MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT\r\nSOAPAction: \"http://schemas.microsoft.com/windowsmetadata/services/2007/09/18/dms/DeviceMetadataService/GetDeviceMetadata\"\r\nContent-Length: 1266\r\nHost: go.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054492_8da46a4b85a5bdfc1721f1f24f484e486588f201.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/c/msdownload/update/others/2026/04/45054492_8da46a4b85a5bdfc1721f1f24f484e486588f201.cab", 
+                "data": "GET /c/msdownload/update/others/2026/04/45054492_8da46a4b85a5bdfc1721f1f24f484e486588f201.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/authrootstl.cab?b91712b263512891", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "ctldl.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/msdownload/update/v3/static/trustedr/en/authrootstl.cab?b91712b263512891", 
+                "data": "GET /msdownload/update/v3/static/trustedr/en/authrootstl.cab?b91712b263512891 HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Thu, 28 Aug 2025 21:00:38 GMT\r\nIf-None-Match: \"48ea40ce5e18dc1:0\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: ctldl.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45056889_f10040c810cebc20b5dd54a6cf2e6b5835907208.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/d/msdownload/update/others/2026/04/45056889_f10040c810cebc20b5dd54a6cf2e6b5835907208.cab", 
+                "data": "GET /d/msdownload/update/others/2026/04/45056889_f10040c810cebc20b5dd54a6cf2e6b5835907208.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?67217a928afe9346", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "ctldl.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?67217a928afe9346", 
+                "data": "GET /msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?67217a928afe9346 HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Fri, 05 Sep 2025 17:00:56 GMT\r\nIf-None-Match: \"77413ba5861edc1:0\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: ctldl.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAOQpOPJdxRqZsAAAAAAA4%3D", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "oneocsp.microsoft.com", 
+                "version": "1.1", 
+                "path": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAOQpOPJdxRqZsAAAAAAA4%3D", 
+                "data": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAOQpOPJdxRqZsAAAAAAA4%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Thu, 02 Apr 2026 00:00:00 GMT\r\nIf-None-Match: \"7924b67b9b0011e30a97667951f3813979b43762c3812424e90ea355e5242224\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://4.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/e08d98cb-aa18-4891-a4f4-b1c1361c5396?P1=1775633288&P2=404&P3=2&P4=c%2bJf2tMzdXLOfDijRSBH96WwnS%2bDpf125fTiaqZKNr3dMEqzI2NHfOCejCDYxx%2fdG34aRGwMtI9NdRFdhMQP0g%3d%3d", 
+                "user-agent": "Microsoft-Delivery-Optimization/10.0", 
+                "method": "GET", 
+                "host": "4.tlu.dl.delivery.mp.microsoft.com", 
+                "version": "1.1", 
+                "path": "/filestreamingservice/files/e08d98cb-aa18-4891-a4f4-b1c1361c5396?P1=1775633288&P2=404&P3=2&P4=c%2bJf2tMzdXLOfDijRSBH96WwnS%2bDpf125fTiaqZKNr3dMEqzI2NHfOCejCDYxx%2fdG34aRGwMtI9NdRFdhMQP0g%3d%3d", 
+                "data": "GET /filestreamingservice/files/e08d98cb-aa18-4891-a4f4-b1c1361c5396?P1=1775633288&P2=404&P3=2&P4=c%2bJf2tMzdXLOfDijRSBH96WwnS%2bDpf125fTiaqZKNr3dMEqzI2NHfOCejCDYxx%2fdG34aRGwMtI9NdRFdhMQP0g%3d%3d HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nRange: bytes=0-1\r\nUser-Agent: Microsoft-Delivery-Optimization/10.0\r\nMS-CV: afLeUxQ34UqPxz1Y.1.7.9.1.10.6.6.3.1.1\r\nContent-Length: 0\r\nHost: 4.tlu.dl.delivery.mp.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45055322_af130fbc3ea2550581aff9c0e4c54036a7bbe3b5.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/d/msdownload/update/others/2026/04/45055322_af130fbc3ea2550581aff9c0e4c54036a7bbe3b5.cab", 
+                "data": "GET /d/msdownload/update/others/2026/04/45055322_af130fbc3ea2550581aff9c0e4c54036a7bbe3b5.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 2, 
+                "body": "", 
+                "uri": "http://go.microsoft.com/fwlink/?LinkID=252669&clcid=0x409", 
+                "user-agent": "MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT", 
+                "method": "POST", 
+                "host": "go.microsoft.com", 
+                "version": "1.1", 
+                "path": "/fwlink/?LinkID=252669&clcid=0x409", 
+                "data": "POST /fwlink/?LinkID=252669&clcid=0x409 HTTP/1.1\r\nConnection: Keep-Alive\r\nContent-Type: text/xml; charset=\"UTF-16LE\"\r\nUser-Agent: MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT\r\nSOAPAction: \"http://schemas.microsoft.com/windowsmetadata/services/2007/09/18/dms/DeviceMetadataService/GetDeviceMetadata\"\r\nContent-Length: 1244\r\nHost: go.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45053687_34dc32bd9ac93c5ccde648064be95b130c478f36.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/d/msdownload/update/others/2026/04/45053687_34dc32bd9ac93c5ccde648064be95b130c478f36.cab", 
+                "data": "GET /d/msdownload/update/others/2026/04/45053687_34dc32bd9ac93c5ccde648064be95b130c478f36.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054380_3e76748625e336f33a20e15566aebd97ecb2bed8.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/c/msdownload/update/others/2026/04/45054380_3e76748625e336f33a20e15566aebd97ecb2bed8.cab", 
+                "data": "GET /c/msdownload/update/others/2026/04/45054380_3e76748625e336f33a20e15566aebd97ecb2bed8.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "oneocsp.microsoft.com", 
+                "version": "1.1", 
+                "path": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D", 
+                "data": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Thu, 02 Apr 2026 00:00:00 GMT\r\nIf-None-Match: \"11838551a76e2f5c6e170761e0519c9a60896957bdfd3a1c164385397047c36c\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45055885_300083268d68edbeeb2ece748e317c53bbca5ec3.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/c/msdownload/update/others/2026/04/45055885_300083268d68edbeeb2ece748e317c53bbca5ec3.cab", 
+                "data": "GET /c/msdownload/update/others/2026/04/45055885_300083268d68edbeeb2ece748e317c53bbca5ec3.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://c.pki.goog/r/r4.crl", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "c.pki.goog", 
+                "version": "1.1", 
+                "path": "/r/r4.crl", 
+                "data": "GET /r/r4.crl HTTP/1.1\r\nCache-Control: max-age = 3000\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Wed, 11 Feb 2026 14:38:00 GMT\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: c.pki.goog\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://go.microsoft.com/fwlink/?LinkID=252669&clcid=0x409", 
+                "user-agent": "MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT", 
+                "method": "POST", 
+                "host": "go.microsoft.com", 
+                "version": "1.1", 
+                "path": "/fwlink/?LinkID=252669&clcid=0x409", 
+                "data": "POST /fwlink/?LinkID=252669&clcid=0x409 HTTP/1.1\r\nConnection: Keep-Alive\r\nContent-Type: text/xml; charset=\"UTF-16LE\"\r\nUser-Agent: MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT\r\nSOAPAction: \"http://schemas.microsoft.com/windowsmetadata/services/2007/09/18/dms/DeviceMetadataService/GetDeviceMetadata\"\r\nContent-Length: 1902\r\nHost: go.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45056341_a78e23e2a3b63d300261b41af591c13b177ffc3c.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/c/msdownload/update/others/2026/04/45056341_a78e23e2a3b63d300261b41af591c13b177ffc3c.cab", 
+                "data": "GET /c/msdownload/update/others/2026/04/45056341_a78e23e2a3b63d300261b41af591c13b177ffc3c.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBQ3L3%2F%2Fa6ADK8NraY2GXzVaYrHG4AQUb6t%2B2v%2BXQ3LsO2d33oJhNYhHQoUCEzMAAAAFUWohyJgUzPcAAAAAAAU%3D", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "oneocsp.microsoft.com", 
+                "version": "1.1", 
+                "path": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBQ3L3%2F%2Fa6ADK8NraY2GXzVaYrHG4AQUb6t%2B2v%2BXQ3LsO2d33oJhNYhHQoUCEzMAAAAFUWohyJgUzPcAAAAAAAU%3D", 
+                "data": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBQ3L3%2F%2Fa6ADK8NraY2GXzVaYrHG4AQUb6t%2B2v%2BXQ3LsO2d33oJhNYhHQoUCEzMAAAAFUWohyJgUzPcAAAAAAAU%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Tue, 31 Mar 2026 00:00:00 GMT\r\nIf-None-Match: \"5e06d2638f290a4e367b3b72fbda1e47246206ed053e074393c2e832d34e5c3d\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054506_a4692936170dd5b7e147a58734d0a705b58ed455.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/c/msdownload/update/others/2026/04/45054506_a4692936170dd5b7e147a58734d0a705b58ed455.cab", 
+                "data": "GET /c/msdownload/update/others/2026/04/45054506_a4692936170dd5b7e147a58734d0a705b58ed455.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "oneocsp.microsoft.com", 
+                "version": "1.1", 
+                "path": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D", 
+                "data": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Tue, 31 Mar 2026 00:00:00 GMT\r\nIf-None-Match: \"2aea8c45404ff7449c1ca3aaccc965c679da2392164be5a3869aa48e96dbfffc\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45055782_6d53bb0bcdfaa42a152a40444683f69e43fdb649.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/d/msdownload/update/others/2026/04/45055782_6d53bb0bcdfaa42a152a40444683f69e43fdb649.cab", 
+                "data": "GET /d/msdownload/update/others/2026/04/45055782_6d53bb0bcdfaa42a152a40444683f69e43fdb649.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "oneocsp.microsoft.com", 
+                "version": "1.1", 
+                "path": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D", 
+                "data": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Tue, 31 Mar 2026 00:00:00 GMT\r\nIf-None-Match: \"241164361becf897edff483cb8d9b098d7164c1d20a29a64399d0f470264d184\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054480_b3d8b49c09dbefae6888415d46a15c5a988df1c9.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/c/msdownload/update/others/2026/04/45054480_b3d8b49c09dbefae6888415d46a15c5a988df1c9.cab", 
+                "data": "GET /c/msdownload/update/others/2026/04/45054480_b3d8b49c09dbefae6888415d46a15c5a988df1c9.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "oneocsp.microsoft.com", 
+                "version": "1.1", 
+                "path": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D", 
+                "data": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Thu, 02 Apr 2026 00:00:00 GMT\r\nIf-None-Match: \"c304a1b1b2a5ba7a099bd724fdf9bb7f9383e99f11ee4a776bd38d7d2582ae39\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://tile-service.weather.microsoft.com/en-US/livetile/preinstall?region=US&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold", 
+                "user-agent": "Microsoft-WNS/10.0", 
+                "method": "GET", 
+                "host": "tile-service.weather.microsoft.com", 
+                "version": "1.1", 
+                "path": "/en-US/livetile/preinstall?region=US&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold", 
+                "data": "GET /en-US/livetile/preinstall?region=US&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold HTTP/1.1\r\nConnection: Keep-Alive\r\nUser-Agent: Microsoft-WNS/10.0\r\nHost: tile-service.weather.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45053686_e44d468ea60ab9b45a7c525558b46a8d4717b760.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/d/msdownload/update/others/2026/04/45053686_e44d468ea60ab9b45a7c525558b46a8d4717b760.cab", 
+                "data": "GET /d/msdownload/update/others/2026/04/45053686_e44d468ea60ab9b45a7c525558b46a8d4717b760.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://4.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/ac9b589c-5f10-41e1-895d-8cb3c69c7882?P1=1775641528&P2=404&P3=2&P4=AP1IgWyYtlq7MHDUbf3hCzso3MAgbYzvTXHhCL6el4fSBsZTbAOQBbAE5MoqHiuSUKkPxhdzgSxQAYCAJFVMyA%3d%3d", 
+                "user-agent": "Microsoft-Delivery-Optimization/10.0", 
+                "method": "GET", 
+                "host": "4.tlu.dl.delivery.mp.microsoft.com", 
+                "version": "1.1", 
+                "path": "/filestreamingservice/files/ac9b589c-5f10-41e1-895d-8cb3c69c7882?P1=1775641528&P2=404&P3=2&P4=AP1IgWyYtlq7MHDUbf3hCzso3MAgbYzvTXHhCL6el4fSBsZTbAOQBbAE5MoqHiuSUKkPxhdzgSxQAYCAJFVMyA%3d%3d", 
+                "data": "GET /filestreamingservice/files/ac9b589c-5f10-41e1-895d-8cb3c69c7882?P1=1775641528&P2=404&P3=2&P4=AP1IgWyYtlq7MHDUbf3hCzso3MAgbYzvTXHhCL6el4fSBsZTbAOQBbAE5MoqHiuSUKkPxhdzgSxQAYCAJFVMyA%3d%3d HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nRange: bytes=0-1\r\nUser-Agent: Microsoft-Delivery-Optimization/10.0\r\nMS-CV: afLeUxQ34UqPxz1Y.1.7.9.1.10.4.7.3.1.1\r\nContent-Length: 0\r\nHost: 4.tlu.dl.delivery.mp.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?e52da42385f1bd0e", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "ctldl.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?e52da42385f1bd0e", 
+                "data": "GET /msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?e52da42385f1bd0e HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: ctldl.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://go.microsoft.com/fwlink/?LinkID=252669&clcid=0x409", 
+                "user-agent": "MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT", 
+                "method": "POST", 
+                "host": "go.microsoft.com", 
+                "version": "1.1", 
+                "path": "/fwlink/?LinkID=252669&clcid=0x409", 
+                "data": "POST /fwlink/?LinkID=252669&clcid=0x409 HTTP/1.1\r\nConnection: Keep-Alive\r\nContent-Type: text/xml; charset=\"UTF-16LE\"\r\nUser-Agent: MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT\r\nSOAPAction: \"http://schemas.microsoft.com/windowsmetadata/services/2007/09/18/dms/DeviceMetadataService/GetDeviceMetadata\"\r\nContent-Length: 2644\r\nHost: go.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45054381_07816dd3cfbac40ff4f78c094050081ae1d998f4.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/c/msdownload/update/others/2026/04/45054381_07816dd3cfbac40ff4f78c094050081ae1d998f4.cab", 
+                "data": "GET /c/msdownload/update/others/2026/04/45054381_07816dd3cfbac40ff4f78c094050081ae1d998f4.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/d/msdownload/update/others/2026/04/45053786_f7d2807278bca7a955cb4e6b4e838d73401ea78b.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/d/msdownload/update/others/2026/04/45053786_f7d2807278bca7a955cb4e6b4e838d73401ea78b.cab", 
+                "data": "GET /d/msdownload/update/others/2026/04/45053786_f7d2807278bca7a955cb4e6b4e838d73401ea78b.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAMSWShb0QgOyIAAAAAAAw%3D", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "oneocsp.microsoft.com", 
+                "version": "1.1", 
+                "path": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAMSWShb0QgOyIAAAAAAAw%3D", 
+                "data": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAMSWShb0QgOyIAAAAAAAw%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Thu, 02 Apr 2026 00:00:00 GMT\r\nIf-None-Match: \"41294b679df0f4b306f96fecfee1d364c825c546acd44986dab932b32f6fc2e2\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?a299f463c6027b0c", 
+                "user-agent": "Microsoft-CryptoAPI/10.0", 
+                "method": "GET", 
+                "host": "ctldl.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?a299f463c6027b0c", 
+                "data": "GET /msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?a299f463c6027b0c HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Fri, 02 Jun 2017 17:39:05 GMT\r\nIf-None-Match: \"80424021c7dbd21:0\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: ctldl.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }, 
+            {
+                "count": 1, 
+                "body": "", 
+                "uri": "http://download.windowsupdate.com/c/msdownload/update/others/2026/04/45056441_56b5c1af4a689f1f7645701c616a80a1173971f7.cab", 
+                "user-agent": "Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0", 
+                "method": "GET", 
+                "host": "download.windowsupdate.com", 
+                "version": "1.1", 
+                "path": "/c/msdownload/update/others/2026/04/45056441_56b5c1af4a689f1f7645701c616a80a1173971f7.cab", 
+                "data": "GET /c/msdownload/update/others/2026/04/45056441_56b5c1af4a689f1f7645701c616a80a1173971f7.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com\r\n\r\n", 
+                "port": 80
+            }
+        ], 
+        "icmp": [
+            {
+                "src": "192.168.56.102", 
+                "dst": "8.8.8.8", 
+                "type": 3, 
+                "data": ""
+            }
+        ], 
+        "smtp": [], 
+        "tcp": [
+            {
+                "src": "192.168.56.102", 
+                "dst": "104.116.17.151", 
+                "offset": 12082, 
+                "time": 8.761322975158691, 
+                "dport": 443, 
+                "sport": 49843
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "104.116.17.152", 
+                "offset": 22522, 
+                "time": 7.175373077392578, 
+                "dport": 80, 
+                "sport": 49836
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "104.116.17.152", 
+                "offset": 25622, 
+                "time": 7.50597620010376, 
+                "dport": 80, 
+                "sport": 49837
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "104.116.17.152", 
+                "offset": 29450, 
+                "time": 8.032083988189697, 
+                "dport": 80, 
+                "sport": 49840
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "104.116.17.152", 
+                "offset": 32552, 
+                "time": 8.57005500793457, 
+                "dport": 80, 
+                "sport": 49841
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "104.116.17.152", 
+                "offset": 35676, 
+                "time": 9.563307046890259, 
+                "dport": 80, 
+                "sport": 49844
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "109.61.38.38", 
+                "offset": 40246, 
+                "time": 84.76659107208252, 
+                "dport": 80, 
+                "sport": 49860
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "109.61.38.38", 
+                "offset": 41862, 
+                "time": 84.78588008880615, 
+                "dport": 80, 
+                "sport": 49861
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "13.69.116.104", 
+                "offset": 43844, 
+                "time": 9.634952068328857, 
+                "dport": 443, 
+                "sport": 49845
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "13.70.79.200", 
+                "offset": 53109, 
+                "time": 62.578253984451294, 
+                "dport": 443, 
+                "sport": 49854
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "13.70.79.200", 
+                "offset": 62045, 
+                "time": 116.18797397613525, 
+                "dport": 443, 
+                "sport": 49867
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "134.33.4.17", 
+                "offset": 72437, 
+                "time": 62.748555183410645, 
+                "dport": 443, 
+                "sport": 49855
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "142.250.196.195", 
+                "offset": 184486, 
+                "time": 71.4426851272583, 
+                "dport": 80, 
+                "sport": 49857
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "142.250.77.3", 
+                "offset": 185695, 
+                "time": 33.44821810722351, 
+                "dport": 443, 
+                "sport": 49853
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "146.75.114.172", 
+                "offset": 196806, 
+                "time": 70.93733811378479, 
+                "dport": 80, 
+                "sport": 49856
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "146.75.114.172", 
+                "offset": 198842, 
+                "time": 116.93813419342041, 
+                "dport": 80, 
+                "sport": 49868
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "172.187.86.72", 
+                "offset": 382265, 
+                "time": 9.771332025527954, 
+                "dport": 443, 
+                "sport": 49847
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "172.187.86.72", 
+                "offset": 393865, 
+                "time": 10.444987058639526, 
+                "dport": 443, 
+                "sport": 49848
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "172.187.86.72", 
+                "offset": 407405, 
+                "time": 75.2644259929657, 
+                "dport": 443, 
+                "sport": 49859
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "172.187.86.72", 
+                "offset": 419078, 
+                "time": 84.86151814460754, 
+                "dport": 443, 
+                "sport": 49862
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "172.187.86.74", 
+                "offset": 432321, 
+                "time": 146.20778608322144, 
+                "dport": 443, 
+                "sport": 49869
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "199.232.162.172", 
+                "offset": 447904, 
+                "time": 9.72791314125061, 
+                "dport": 80, 
+                "sport": 49846
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "20.190.166.132", 
+                "offset": 458526, 
+                "time": 7.7312331199646, 
+                "dport": 443, 
+                "sport": 49838
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "20.190.166.132", 
+                "offset": 482380, 
+                "time": 7.729336977005005, 
+                "dport": 443, 
+                "sport": 49839
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "20.190.166.132", 
+                "offset": 523915, 
+                "time": 23.780742168426514, 
+                "dport": 443, 
+                "sport": 49852
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "20.190.166.132", 
+                "offset": 548954, 
+                "time": 114.60307502746582, 
+                "dport": 443, 
+                "sport": 49865
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "204.79.197.203", 
+                "offset": 585912, 
+                "time": 11.652222156524658, 
+                "dport": 80, 
+                "sport": 49849
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "204.79.197.203", 
+                "offset": 593476, 
+                "time": 71.80784106254578, 
+                "dport": 80, 
+                "sport": 49858
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "72.147.149.16", 
+                "offset": 636892, 
+                "time": 109.38309001922607, 
+                "dport": 443, 
+                "sport": 49863
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "72.147.149.16", 
+                "offset": 647277, 
+                "time": 110.4114670753479, 
+                "dport": 443, 
+                "sport": 49864
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "74.178.240.51", 
+                "offset": 656650, 
+                "time": 115.3026351928711, 
+                "dport": 443, 
+                "sport": 49866
+            }, 
+            {
+                "src": "192.168.56.102", 
+                "dst": "96.17.2.43", 
+                "offset": 2013377, 
+                "time": 8.637149095535278, 
+                "dport": 80, 
+                "sport": 49842
+            }
+        ], 
+        "smtp_ex": [], 
+        "mitm": [], 
+        "hosts": [
+            "104.116.17.151", 
+            "104.116.17.152", 
+            "109.61.38.38", 
+            "13.69.116.104", 
+            "13.70.79.200", 
+            "134.33.4.17", 
+            "135.232.92.97", 
+            "142.250.196.195", 
+            "142.250.77.3", 
+            "146.75.114.172", 
+            "172.187.86.72", 
+            "172.187.86.74", 
+            "199.232.162.172", 
+            "20.189.79.72", 
+            "20.190.166.132", 
+            "204.79.197.203", 
+            "23.56.24.63", 
+            "72.147.149.16", 
+            "74.178.240.51", 
+            "8.8.8.8", 
+            "96.17.2.43", 
+            "96.7.102.164"
+        ], 
+        "pcap_sha256": "e81270a39698a1a1c86e06062d3b24150f694c4925df531ec9761d79ec93ed4f", 
+        "dns": [
+            {
+                "type": "A", 
+                "request": "pti.store.microsoft.com", 
+                "answers": []
+            }, 
+            {
+                "type": "A", 
+                "request": "tile-service.weather.microsoft.com", 
+                "answers": [
+                    {
+                        "data": "wildcard.weather.microsoft.com.edgekey.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "e15275.d.akamaiedge.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "96.17.2.43", 
+                        "type": "A"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "dns.msftncsi.com", 
+                "answers": [
+                    {
+                        "data": "131.107.255.255", 
+                        "type": "A"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "client.wns.windows.com", 
+                "answers": [
+                    {
+                        "data": "172.187.86.72", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "wns.notify.trafficmanager.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "172.187.86.74", 
+                        "type": "A"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "fe2cr.update.microsoft.com", 
+                "answers": [
+                    {
+                        "data": "134.33.4.17", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "fe2cr.update.msft.com.trafficmanager.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "135.18.128.211", 
+                        "type": "A"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "ctldl.windowsupdate.com", 
+                "answers": [
+                    {
+                        "data": "bg.microsoft.map.fastly.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "wu-b-net.trafficmanager.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "ctldl.windowsupdate.com.delivery.microsoft.com", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "199.232.162.172", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "146.75.114.172", 
+                        "type": "A"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "go.microsoft.com", 
+                "answers": [
+                    {
+                        "data": "go.microsoft.com.edgekey.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "e11290.dspg.akamaiedge.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "104.116.17.152", 
+                        "type": "A"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "v10.events.data.microsoft.com", 
+                "answers": [
+                    {
+                        "data": "onedscolprdweu06.westeurope.cloudapp.azure.com", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "win-global-asimov-leafs-events-data.trafficmanager.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "13.69.116.104", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "13.70.79.200", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "onedscolprdaue01.australiaeast.cloudapp.azure.com", 
+                        "type": "CNAME"
+                    }
+                ]
+            }, 
+            {
+                "type": "AAAA", 
+                "request": "wpad.local", 
+                "answers": []
+            }, 
+            {
+                "type": "A", 
+                "request": "login.live.com", 
+                "answers": [
+                    {
+                        "data": "20.190.166.66", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "40.126.38.22", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "20.190.166.132", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "40.126.38.19", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "login.msa.msidentity.com", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "www.tm.v4.a.prd.aadg.trafficmanager.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "40.126.38.20", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "20.190.166.67", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "prdv4a.aadg.msidentity.com", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "40.126.38.21", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "20.190.166.131", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "www.tm.lg.prod.aadmsa.akadns.net", 
+                        "type": "CNAME"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "update.googleapis.com", 
+                "answers": [
+                    {
+                        "data": "142.250.77.3", 
+                        "type": "A"
+                    }
+                ]
+            }, 
+            {
+                "type": "All", 
+                "request": "WinDev2004Eval.local", 
+                "answers": []
+            }, 
+            {
+                "type": "A", 
+                "request": "c.pki.goog", 
+                "answers": [
+                    {
+                        "data": "pki-goog.l.google.com", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "142.250.196.195", 
+                        "type": "A"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "tsfe.trafficshaping.dsp.mp.microsoft.com", 
+                "answers": [
+                    {
+                        "data": "72.147.149.16", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "tsfe.trafficshaping.dsp.mp.microsoft.com.delivery.microsoft.com", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "ts-frontend.trafficmanager.net", 
+                        "type": "CNAME"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "oneocsp.microsoft.com", 
+                "answers": [
+                    {
+                        "data": "a-0003.a-msedge.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "204.79.197.203", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "oneocsp-microsoft-com.a-0003.a-msedge.net", 
+                        "type": "CNAME"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "download.windowsupdate.com", 
+                "answers": [
+                    {
+                        "data": "fg.microsoft.map.fastly.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "download.windowsupdate.com.delivery.microsoft.com", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "146.75.114.172", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "wu-f-net.trafficmanager.net", 
+                        "type": "CNAME"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "cdn.onenote.net", 
+                "answers": [
+                    {
+                        "data": "cdn.onenote.net.edgekey.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "e1553.dspg.akamaiedge.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "104.116.17.151", 
+                        "type": "A"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "wpad.local", 
+                "answers": []
+            }, 
+            {
+                "type": "A", 
+                "request": "fe3cr.delivery.mp.microsoft.com", 
+                "answers": [
+                    {
+                        "data": "glb.cws.prod.dcat.dsp.trafficmanager.net", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "fe3.delivery.mp.microsoft.com", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "74.178.240.51", 
+                        "type": "A"
+                    }
+                ]
+            }
+        ], 
+        "http_ex": [
+            {
+                "status": 403, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/fe7a133a84dba3c2df1590effc25952cfc932790", 
+                    "sha1": "fe7a133a84dba3c2df1590effc25952cfc932790", 
+                    "md5": "85ba4f29d9dd0286cfec3a2b43ed21bc"
+                }, 
+                "sha1": "fe7a133a84dba3c2df1590effc25952cfc932790", 
+                "protocol": "http", 
+                "dst": "104.116.17.152", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/33bd8e4608772783345b94e14374b2023a005498", 
+                    "sha1": "33bd8e4608772783345b94e14374b2023a005498", 
+                    "md5": "07cfef68760cd4bc0773125f7319872c"
+                }, 
+                "request": "POST /fwlink/?LinkID=252669&clcid=0x409 HTTP/1.1\r\nConnection: Keep-Alive\r\nContent-Type: text/xml; charset=\"UTF-16LE\"\r\nUser-Agent: MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT\r\nSOAPAction: \"http://schemas.microsoft.com/windowsmetadata/services/2007/09/18/dms/DeviceMetadataService/GetDeviceMetadata\"\r\nContent-Length: 1244\r\nHost: go.microsoft.com", 
+                "uri": "/fwlink/?LinkID=252669&clcid=0x409", 
+                "response": "HTTP/1.1 403 Forbidden\r\nServer: AkamaiGHost\r\nMime-Version: 1.0\r\nContent-Type: text/html\r\nContent-Length: 382\r\nExpires: Wed, 08 Apr 2026 09:28:38 GMT\r\nCache-Control: max-age=0, no-cache, no-store\r\nPragma: no-cache\r\nDate: Wed, 08 Apr 2026 09:28:38 GMT\r\nConnection: close", 
+                "host": "go.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/fe7a133a84dba3c2df1590effc25952cfc932790", 
+                "sport": 49836, 
+                "method": "POST", 
+                "md5": "85ba4f29d9dd0286cfec3a2b43ed21bc"
+            }, 
+            {
+                "status": 403, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/cccd5426e763388dff368a2c2e291312dd130723", 
+                    "sha1": "cccd5426e763388dff368a2c2e291312dd130723", 
+                    "md5": "6586a63c80be4146d04292ba67fbc7b6"
+                }, 
+                "sha1": "cccd5426e763388dff368a2c2e291312dd130723", 
+                "protocol": "http", 
+                "dst": "104.116.17.152", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/7b006e1d884a9d7c4c2c0a4458d6435a00a62d47", 
+                    "sha1": "7b006e1d884a9d7c4c2c0a4458d6435a00a62d47", 
+                    "md5": "c03338366b551f8a6e2a7d3f0e73d031"
+                }, 
+                "request": "POST /fwlink/?LinkID=252669&clcid=0x409 HTTP/1.1\r\nConnection: Keep-Alive\r\nContent-Type: text/xml; charset=\"UTF-16LE\"\r\nUser-Agent: MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT\r\nSOAPAction: \"http://schemas.microsoft.com/windowsmetadata/services/2007/09/18/dms/DeviceMetadataService/GetDeviceMetadata\"\r\nContent-Length: 1902\r\nHost: go.microsoft.com", 
+                "uri": "/fwlink/?LinkID=252669&clcid=0x409", 
+                "response": "HTTP/1.1 403 Forbidden\r\nServer: AkamaiGHost\r\nMime-Version: 1.0\r\nContent-Type: text/html\r\nContent-Length: 382\r\nExpires: Wed, 08 Apr 2026 09:28:38 GMT\r\nCache-Control: max-age=0, no-cache, no-store\r\nPragma: no-cache\r\nDate: Wed, 08 Apr 2026 09:28:38 GMT\r\nConnection: close", 
+                "host": "go.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/cccd5426e763388dff368a2c2e291312dd130723", 
+                "sport": 49837, 
+                "method": "POST", 
+                "md5": "6586a63c80be4146d04292ba67fbc7b6"
+            }, 
+            {
+                "status": 403, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/21fac76879a8ebf230c691bbf38144ccb955084e", 
+                    "sha1": "21fac76879a8ebf230c691bbf38144ccb955084e", 
+                    "md5": "4a24f37a02fcb97b5309c5b270c868d6"
+                }, 
+                "sha1": "21fac76879a8ebf230c691bbf38144ccb955084e", 
+                "protocol": "http", 
+                "dst": "104.116.17.152", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/7489bcfab8c095cd16ec1ae19357d2ab6e660f33", 
+                    "sha1": "7489bcfab8c095cd16ec1ae19357d2ab6e660f33", 
+                    "md5": "69de6b070d3573cef138edd0ec5eaf7e"
+                }, 
+                "request": "POST /fwlink/?LinkID=252669&clcid=0x409 HTTP/1.1\r\nConnection: Keep-Alive\r\nContent-Type: text/xml; charset=\"UTF-16LE\"\r\nUser-Agent: MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT\r\nSOAPAction: \"http://schemas.microsoft.com/windowsmetadata/services/2007/09/18/dms/DeviceMetadataService/GetDeviceMetadata\"\r\nContent-Length: 1244\r\nHost: go.microsoft.com", 
+                "uri": "/fwlink/?LinkID=252669&clcid=0x409", 
+                "response": "HTTP/1.1 403 Forbidden\r\nServer: AkamaiGHost\r\nMime-Version: 1.0\r\nContent-Type: text/html\r\nContent-Length: 384\r\nExpires: Wed, 08 Apr 2026 09:28:39 GMT\r\nCache-Control: max-age=0, no-cache, no-store\r\nPragma: no-cache\r\nDate: Wed, 08 Apr 2026 09:28:39 GMT\r\nConnection: close", 
+                "host": "go.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/21fac76879a8ebf230c691bbf38144ccb955084e", 
+                "sport": 49840, 
+                "method": "POST", 
+                "md5": "4a24f37a02fcb97b5309c5b270c868d6"
+            }, 
+            {
+                "status": 403, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/1c0b15f03db14cfc01a2eab9b5ad4a8e3a177121", 
+                    "sha1": "1c0b15f03db14cfc01a2eab9b5ad4a8e3a177121", 
+                    "md5": "ca26e5116f6e9aff51ea0d2fc6463ec6"
+                }, 
+                "sha1": "1c0b15f03db14cfc01a2eab9b5ad4a8e3a177121", 
+                "protocol": "http", 
+                "dst": "104.116.17.152", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/590268a2fe98dac6b3dd9dc31d746a2af2d1eb0e", 
+                    "sha1": "590268a2fe98dac6b3dd9dc31d746a2af2d1eb0e", 
+                    "md5": "a86a6e3fc53acdffe17fb373283c48c7"
+                }, 
+                "request": "POST /fwlink/?LinkID=252669&clcid=0x409 HTTP/1.1\r\nConnection: Keep-Alive\r\nContent-Type: text/xml; charset=\"UTF-16LE\"\r\nUser-Agent: MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT\r\nSOAPAction: \"http://schemas.microsoft.com/windowsmetadata/services/2007/09/18/dms/DeviceMetadataService/GetDeviceMetadata\"\r\nContent-Length: 1266\r\nHost: go.microsoft.com", 
+                "uri": "/fwlink/?LinkID=252669&clcid=0x409", 
+                "response": "HTTP/1.1 403 Forbidden\r\nServer: AkamaiGHost\r\nMime-Version: 1.0\r\nContent-Type: text/html\r\nContent-Length: 384\r\nExpires: Wed, 08 Apr 2026 09:28:39 GMT\r\nCache-Control: max-age=0, no-cache, no-store\r\nPragma: no-cache\r\nDate: Wed, 08 Apr 2026 09:28:39 GMT\r\nConnection: close", 
+                "host": "go.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/1c0b15f03db14cfc01a2eab9b5ad4a8e3a177121", 
+                "sport": 49841, 
+                "method": "POST", 
+                "md5": "ca26e5116f6e9aff51ea0d2fc6463ec6"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/84fcf887889fe5f6a16e6d2eb3462b26da485ba3", 
+                    "sha1": "84fcf887889fe5f6a16e6d2eb3462b26da485ba3", 
+                    "md5": "c05f10caf1eb2f21fca228eb75c06339"
+                }, 
+                "sha1": "84fcf887889fe5f6a16e6d2eb3462b26da485ba3", 
+                "protocol": "http", 
+                "dst": "96.17.2.43", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /en-US/livetile/preinstall?region=US&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold HTTP/1.1\r\nConnection: Keep-Alive\r\nUser-Agent: Microsoft-WNS/10.0\r\nHost: tile-service.weather.microsoft.com", 
+                "uri": "/en-US/livetile/preinstall?region=US&appid=C98EA5B0842DBB9405BBF071E1DA76512D21FE36&FORM=Threshold", 
+                "response": "HTTP/1.1 200 OK\r\nContent-Type: application/xml; charset=utf-8\r\nAccess-Control-Allow-Credentials: true\r\nAccess-Control-Allow-Headers: TicketType,RequestContinuationKey,AuthToken,Content-Type,x-client-activityid,ms-cv,OneSvc-Uni-Feat-Tun,signedInCookieName,muid,appid,User-Location,user-location,userauthtoken,usertickettype,sitename,s2sauthtoken,thumbprint,Authorization,Ent-Authorization,UserIdToken,DDD-TMPL,DDD-ActivityId,DDD-FeatureSet,DDD-Session-ID,Date,date,ads-referer,ads-referer,taboola-sessionId,taboola-sessionid,Akamai-Request-ID,Akamai-Server-IP,X-MSEdge-Ref,DDD-DebugId,s-xbox-token,OneWebServiceLatency,X-FD-Features,DDD-UserType,traceparent,Widgets,Muted,Velocity,DDD-Auth-Features,SoftLanding,PrefMigrated,DDD-TMPL-Removed,deviceFeatures,Server-Timing,X-1S-Digital-ID,x-ntp-cohort-prefs\r\nAccess-Control-Allow-Methods: PUT,PATCH,POST,GET,OPTIONS,DELETE\r\nAccess-Control-Allow-Origin: *.msn.com\r\nAccess-Control-Expose-Headers: TicketType,RequestContinuationKey,AuthToken,Content-Type,x-client-activityid,ms-cv,OneSvc-Uni-Feat-Tun,signedInCookieName,muid,appid,User-Location,user-location,userauthtoken,usertickettype,sitename,s2sauthtoken,thumbprint,Authorization,Ent-Authorization,UserIdToken,DDD-TMPL,DDD-ActivityId,DDD-FeatureSet,DDD-Session-ID,Date,date,ads-referer,ads-referer,taboola-sessionId,taboola-sessionid,Akamai-Request-ID,Akamai-Server-IP,X-MSEdge-Ref,DDD-DebugId,s-xbox-token,OneWebServiceLatency,X-FD-Features,DDD-UserType,traceparent,Widgets,Muted,Velocity,DDD-Auth-Features,SoftLanding,PrefMigrated,DDD-TMPL-Removed,deviceFeatures,Server-Timing,X-1S-Digital-ID,x-ntp-cohort-prefs\r\nDDD-AuthenticatedWithJwtFlow: False\r\nDDD-UserType: AnonymousMuid\r\nXAP-Workflow-Version: 2.375.0\r\nDDD-DebugId: 93a38172-22db-495b-ada8-7353b13c0991|2026-04-08T09:15:42.4576044Z|fabric_msn|KOC-A|News_1221\r\nDDD-Auth-Features: AT:NA;DID:m-0F8E5B8209646EF01D084CB7088C6FE3;IT:Unknown;MuidStateOrigin:MuidFromClientIDHeader\r\nOneWebServiceLatency: 19\r\nX-MSEdge-ResponseInfo: 19\r\nX-Ceto-ref: 69d61cbe11c74a92b079d2eba58df18a|AFD:69d61cbe11c74a92b079d2eba58df18a|2026-04-08T09:15:42.427Z\r\nnel: {\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1.0}\r\nreport-to: {\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://deff.nelreports.net/api/report?cat=msn\"}]}\r\nX-MSEdge-Ref: Ref A: FB509BB066384633B104C42A29A840A1 Ref B: TPE201050221034 Ref C: 2026-04-08T09:15:42Z\r\nDate: Wed, 08 Apr 2026 09:28:39 GMT\r\nContent-Length: 5150\r\nConnection: keep-alive", 
+                "host": "tile-service.weather.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/84fcf887889fe5f6a16e6d2eb3462b26da485ba3", 
+                "sport": 49842, 
+                "method": "GET", 
+                "md5": "c05f10caf1eb2f21fca228eb75c06339"
+            }, 
+            {
+                "status": 403, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/312b320d8f924873861de8ebb4f3560cfc3224b0", 
+                    "sha1": "312b320d8f924873861de8ebb4f3560cfc3224b0", 
+                    "md5": "d9aa02fa1d22951abd44d95bb756f4e7"
+                }, 
+                "sha1": "312b320d8f924873861de8ebb4f3560cfc3224b0", 
+                "protocol": "http", 
+                "dst": "104.116.17.152", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/c22fefa7b4134054ee0b2fcc8aec649e9086ed03", 
+                    "sha1": "c22fefa7b4134054ee0b2fcc8aec649e9086ed03", 
+                    "md5": "e68d03d7581be4583bb1dac821b8197e"
+                }, 
+                "request": "POST /fwlink/?LinkID=252669&clcid=0x409 HTTP/1.1\r\nConnection: Keep-Alive\r\nContent-Type: text/xml; charset=\"UTF-16LE\"\r\nUser-Agent: MICROSOFT_DEVICE_METADATA_RETRIEVAL_CLIENT\r\nSOAPAction: \"http://schemas.microsoft.com/windowsmetadata/services/2007/09/18/dms/DeviceMetadataService/GetDeviceMetadata\"\r\nContent-Length: 2644\r\nHost: go.microsoft.com", 
+                "uri": "/fwlink/?LinkID=252669&clcid=0x409", 
+                "response": "HTTP/1.1 403 Forbidden\r\nServer: AkamaiGHost\r\nMime-Version: 1.0\r\nContent-Type: text/html\r\nContent-Length: 382\r\nExpires: Wed, 08 Apr 2026 09:28:40 GMT\r\nCache-Control: max-age=0, no-cache, no-store\r\nPragma: no-cache\r\nDate: Wed, 08 Apr 2026 09:28:40 GMT\r\nConnection: close", 
+                "host": "go.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/312b320d8f924873861de8ebb4f3560cfc3224b0", 
+                "sport": 49844, 
+                "method": "POST", 
+                "md5": "d9aa02fa1d22951abd44d95bb756f4e7"
+            }, 
+            {
+                "status": 304, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                "protocol": "http", 
+                "dst": "199.232.162.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?67217a928afe9346 HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Fri, 05 Sep 2025 17:00:56 GMT\r\nIf-None-Match: \"77413ba5861edc1:0\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: ctldl.windowsupdate.com", 
+                "uri": "/msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?67217a928afe9346", 
+                "response": "HTTP/1.1 304 Not Modified\r\nConnection: keep-alive\r\nDate: Wed, 08 Apr 2026 09:28:40 GMT\r\nVia: 1.1 varnish\r\nX-Varnish: 2631002205\r\nCache-Control: public,max-age=900\r\nETag: \"77413ba5861edc1:0\"\r\nAge: 14", 
+                "host": "ctldl.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                "sport": 49846, 
+                "method": "GET", 
+                "md5": "d41d8cd98f00b204e9800998ecf8427e"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/a1dc74ef8495c9a1489dd937659b5c2875027e16", 
+                    "sha1": "a1dc74ef8495c9a1489dd937659b5c2875027e16", 
+                    "md5": "fb60e1afe48764e6bf78719c07813d32"
+                }, 
+                "sha1": "a1dc74ef8495c9a1489dd937659b5c2875027e16", 
+                "protocol": "http", 
+                "dst": "199.232.162.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?e52da42385f1bd0e HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: ctldl.windowsupdate.com", 
+                "uri": "/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?e52da42385f1bd0e", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 7796\r\nCache-Control: public,max-age=900\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Fri, 02 Jun 2017 17:39:05 GMT\r\nETag: \"80424021c7dbd21:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:28:41 GMT\r\nVia: 1.1 varnish\r\nAge: 745\r\nX-Served-By: cache-nrt-rjaa8190072-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 11861\r\nX-Timer: S1775640521.486557,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "ctldl.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/a1dc74ef8495c9a1489dd937659b5c2875027e16", 
+                "sport": 49846, 
+                "method": "GET", 
+                "md5": "fb60e1afe48764e6bf78719c07813d32"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/c86e5ed1c71c3bc7c11fce6a6e7cb2ac08138be9", 
+                    "sha1": "c86e5ed1c71c3bc7c11fce6a6e7cb2ac08138be9", 
+                    "md5": "6869e9b9fc85c38775c031b1edccd1f1"
+                }, 
+                "sha1": "c86e5ed1c71c3bc7c11fce6a6e7cb2ac08138be9", 
+                "protocol": "http", 
+                "dst": "204.79.197.203", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Thu, 02 Apr 2026 00:00:00 GMT\r\nIf-None-Match: \"c304a1b1b2a5ba7a099bd724fdf9bb7f9383e99f11ee4a776bd38d7d2582ae39\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com", 
+                "uri": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D", 
+                "response": "HTTP/1.1 200 OK\r\nCache-Control: max-age=86400\r\nContent-Length: 2280\r\nContent-Type: application/ocsp-response\r\nExpires: Sun, 17 May 2026 07:57:31 GMT\r\nLast-Modified: Tue, 07 Apr 2026 00:00:00 GMT\r\nETag: \"0cb5107686e962f642d3279dde31a06ca107007756856fddbd15a2487431f5f2\"\r\nX-Cache: TCP_HIT\r\nX-Powered-By: ASP.NET\r\nx-content-type-options: nosniff\r\nX-MSEdge-Ref: Ref A: C422C9CFE65F4C2D9D597FAB9C543B10 Ref B: TPE31EDGE0711 Ref C: 2026-04-08T09:28:42Z\r\nDate: Wed, 08 Apr 2026 09:28:42 GMT", 
+                "host": "oneocsp.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/c86e5ed1c71c3bc7c11fce6a6e7cb2ac08138be9", 
+                "sport": 49849, 
+                "method": "GET", 
+                "md5": "6869e9b9fc85c38775c031b1edccd1f1"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/e06a0e3461b3831c736f221172c842f85ffc50aa", 
+                    "sha1": "e06a0e3461b3831c736f221172c842f85ffc50aa", 
+                    "md5": "d3cf0345ce8b7641d37ac9982c022165"
+                }, 
+                "sha1": "e06a0e3461b3831c736f221172c842f85ffc50aa", 
+                "protocol": "http", 
+                "dst": "204.79.197.203", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Tue, 31 Mar 2026 00:00:00 GMT\r\nIf-None-Match: \"241164361becf897edff483cb8d9b098d7164c1d20a29a64399d0f470264d184\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com", 
+                "uri": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D", 
+                "response": "HTTP/1.1 200 OK\r\nCache-Control: max-age=86400\r\nContent-Length: 2280\r\nContent-Type: application/ocsp-response\r\nExpires: Sun, 17 May 2026 07:57:31 GMT\r\nLast-Modified: Tue, 07 Apr 2026 00:00:00 GMT\r\nETag: \"c851927089c1a68cc205449c0b6e4df7ba1f5378b64f98e2647ccd7f6a2fd4ec\"\r\nX-Cache: TCP_HIT\r\nX-Powered-By: ASP.NET\r\nx-content-type-options: nosniff\r\nX-MSEdge-Ref: Ref A: CF16B930C5E94FD7AEFDB78BAB429FEB Ref B: TPE31EDGE0711 Ref C: 2026-04-08T09:28:43Z\r\nDate: Wed, 08 Apr 2026 09:28:43 GMT", 
+                "host": "oneocsp.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/e06a0e3461b3831c736f221172c842f85ffc50aa", 
+                "sport": 49849, 
+                "method": "GET", 
+                "md5": "d3cf0345ce8b7641d37ac9982c022165"
+            }, 
+            {
+                "status": 304, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /msdownload/update/v3/static/trustedr/en/authrootstl.cab?b91712b263512891 HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Thu, 28 Aug 2025 21:00:38 GMT\r\nIf-None-Match: \"48ea40ce5e18dc1:0\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: ctldl.windowsupdate.com", 
+                "uri": "/msdownload/update/v3/static/trustedr/en/authrootstl.cab?b91712b263512891", 
+                "response": "HTTP/1.1 304 Not Modified\r\nConnection: keep-alive\r\nDate: Wed, 08 Apr 2026 09:29:42 GMT\r\nVia: 1.1 varnish\r\nX-Varnish: 3076684147\r\nCache-Control: public,max-age=900\r\nETag: \"48ea40ce5e18dc1:0\"\r\nAge: 306", 
+                "host": "ctldl.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                "sport": 49856, 
+                "method": "GET", 
+                "md5": "d41d8cd98f00b204e9800998ecf8427e"
+            }, 
+            {
+                "status": 304, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                "protocol": "http", 
+                "dst": "142.250.196.195", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /r/r4.crl HTTP/1.1\r\nCache-Control: max-age = 3000\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Wed, 11 Feb 2026 14:38:00 GMT\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: c.pki.goog", 
+                "uri": "/r/r4.crl", 
+                "response": "HTTP/1.1 304 Not Modified\r\nDate: Wed, 08 Apr 2026 08:46:27 GMT\r\nExpires: Wed, 08 Apr 2026 09:36:27 GMT\r\nAge: 2595\r\nLast-Modified: Wed, 11 Feb 2026 14:38:00 GMT\r\nCache-Control: public, max-age=3000\r\nVary: Accept-Encoding", 
+                "host": "c.pki.goog", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                "sport": 49857, 
+                "method": "GET", 
+                "md5": "d41d8cd98f00b204e9800998ecf8427e"
+            }, 
+            {
+                "status": 304, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?a299f463c6027b0c HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Fri, 02 Jun 2017 17:39:05 GMT\r\nIf-None-Match: \"80424021c7dbd21:0\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: ctldl.windowsupdate.com", 
+                "uri": "/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?a299f463c6027b0c", 
+                "response": "HTTP/1.1 304 Not Modified\r\nConnection: keep-alive\r\nDate: Wed, 08 Apr 2026 09:29:42 GMT\r\nVia: 1.1 varnish\r\nX-Varnish: 3076693505\r\nCache-Control: public,max-age=900\r\nETag: \"80424021c7dbd21:0\"\r\nAge: 806", 
+                "host": "ctldl.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                "sport": 49856, 
+                "method": "GET", 
+                "md5": "d41d8cd98f00b204e9800998ecf8427e"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/5167be5c0520962d5b15ed3ae2e47c548a4626f4", 
+                    "sha1": "5167be5c0520962d5b15ed3ae2e47c548a4626f4", 
+                    "md5": "6a2c195a0a0c270e74fcd6d77d6ae39e"
+                }, 
+                "sha1": "5167be5c0520962d5b15ed3ae2e47c548a4626f4", 
+                "protocol": "http", 
+                "dst": "204.79.197.203", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBQ3L3%2F%2Fa6ADK8NraY2GXzVaYrHG4AQUb6t%2B2v%2BXQ3LsO2d33oJhNYhHQoUCEzMAAAAFUWohyJgUzPcAAAAAAAU%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Tue, 31 Mar 2026 00:00:00 GMT\r\nIf-None-Match: \"5e06d2638f290a4e367b3b72fbda1e47246206ed053e074393c2e832d34e5c3d\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com", 
+                "uri": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBQ3L3%2F%2Fa6ADK8NraY2GXzVaYrHG4AQUb6t%2B2v%2BXQ3LsO2d33oJhNYhHQoUCEzMAAAAFUWohyJgUzPcAAAAAAAU%3D", 
+                "response": "HTTP/1.1 200 OK\r\nCache-Control: max-age=86400\r\nContent-Length: 960\r\nContent-Type: application/ocsp-response\r\nExpires: Sun, 10 May 2026 10:15:01 GMT\r\nLast-Modified: Tue, 07 Apr 2026 00:00:00 GMT\r\nETag: \"3bb715fd16abbf0961871cdc44ee6326746796ba1f805e2a126ca7a233e67bdc\"\r\nX-Cache: TCP_HIT\r\nX-Powered-By: ASP.NET\r\nx-content-type-options: nosniff\r\nX-MSEdge-Ref: Ref A: 9F9834E90E634665B04192B5BF7768B9 Ref B: TPE31EDGE0418 Ref C: 2026-04-08T09:29:42Z\r\nDate: Wed, 08 Apr 2026 09:29:42 GMT", 
+                "host": "oneocsp.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/5167be5c0520962d5b15ed3ae2e47c548a4626f4", 
+                "sport": 49858, 
+                "method": "GET", 
+                "md5": "6a2c195a0a0c270e74fcd6d77d6ae39e"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/c86e5ed1c71c3bc7c11fce6a6e7cb2ac08138be9", 
+                    "sha1": "c86e5ed1c71c3bc7c11fce6a6e7cb2ac08138be9", 
+                    "md5": "6869e9b9fc85c38775c031b1edccd1f1"
+                }, 
+                "sha1": "c86e5ed1c71c3bc7c11fce6a6e7cb2ac08138be9", 
+                "protocol": "http", 
+                "dst": "204.79.197.203", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Thu, 02 Apr 2026 00:00:00 GMT\r\nIf-None-Match: \"11838551a76e2f5c6e170761e0519c9a60896957bdfd3a1c164385397047c36c\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com", 
+                "uri": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAPMyBlN%2B5Crk8AAAAAAA8%3D", 
+                "response": "HTTP/1.1 200 OK\r\nCache-Control: max-age=86400\r\nContent-Length: 2280\r\nContent-Type: application/ocsp-response\r\nExpires: Sun, 17 May 2026 07:57:31 GMT\r\nLast-Modified: Tue, 07 Apr 2026 00:00:00 GMT\r\nETag: \"0cb5107686e962f642d3279dde31a06ca107007756856fddbd15a2487431f5f2\"\r\nX-Cache: TCP_HIT\r\nX-Powered-By: ASP.NET\r\nx-content-type-options: nosniff\r\nX-MSEdge-Ref: Ref A: 841DE716F46D4AB89D8AAD7BC7074C50 Ref B: TPE31EDGE0418 Ref C: 2026-04-08T09:29:43Z\r\nDate: Wed, 08 Apr 2026 09:29:42 GMT", 
+                "host": "oneocsp.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/c86e5ed1c71c3bc7c11fce6a6e7cb2ac08138be9", 
+                "sport": 49858, 
+                "method": "GET", 
+                "md5": "6869e9b9fc85c38775c031b1edccd1f1"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/eb4e677d989461b7905f2a2a1f25fadfe3487d01", 
+                    "sha1": "eb4e677d989461b7905f2a2a1f25fadfe3487d01", 
+                    "md5": "fc135c81cf96e7a68bbbd4dbc11346cf"
+                }, 
+                "sha1": "eb4e677d989461b7905f2a2a1f25fadfe3487d01", 
+                "protocol": "http", 
+                "dst": "204.79.197.203", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Tue, 31 Mar 2026 00:00:00 GMT\r\nIf-None-Match: \"2aea8c45404ff7449c1ca3aaccc965c679da2392164be5a3869aa48e96dbfffc\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com", 
+                "uri": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAALE%2BVmfUqbVYAAAAAAAAs%3D", 
+                "response": "HTTP/1.1 200 OK\r\nCache-Control: max-age=86400\r\nContent-Length: 2280\r\nContent-Type: application/ocsp-response\r\nExpires: Sun, 17 May 2026 07:57:31 GMT\r\nLast-Modified: Tue, 07 Apr 2026 00:00:00 GMT\r\nETag: \"5c5ba496ff0fa2f395fdb1fbf99ad48625b36173126ada49f77ab8845b72ba3b\"\r\nX-Cache: TCP_HIT\r\nX-Powered-By: ASP.NET\r\nx-content-type-options: nosniff\r\nX-MSEdge-Ref: Ref A: E713A2962ED24E978133850F57329E5E Ref B: TPE31EDGE0418 Ref C: 2026-04-08T09:29:43Z\r\nDate: Wed, 08 Apr 2026 09:29:42 GMT", 
+                "host": "oneocsp.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/eb4e677d989461b7905f2a2a1f25fadfe3487d01", 
+                "sport": 49858, 
+                "method": "GET", 
+                "md5": "fc135c81cf96e7a68bbbd4dbc11346cf"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/efbce2ebde438d2e09a44a239fa310136f122140", 
+                    "sha1": "efbce2ebde438d2e09a44a239fa310136f122140", 
+                    "md5": "e22950c9a9fef3a8dedd503b05e09bd6"
+                }, 
+                "sha1": "efbce2ebde438d2e09a44a239fa310136f122140", 
+                "protocol": "http", 
+                "dst": "204.79.197.203", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAMSWShb0QgOyIAAAAAAAw%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Thu, 02 Apr 2026 00:00:00 GMT\r\nIf-None-Match: \"41294b679df0f4b306f96fecfee1d364c825c546acd44986dab932b32f6fc2e2\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com", 
+                "uri": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAMSWShb0QgOyIAAAAAAAw%3D", 
+                "response": "HTTP/1.1 200 OK\r\nCache-Control: max-age=86400\r\nContent-Length: 2280\r\nContent-Type: application/ocsp-response\r\nExpires: Sun, 17 May 2026 07:57:31 GMT\r\nLast-Modified: Tue, 07 Apr 2026 00:00:00 GMT\r\nETag: \"538fb0f47d026b82cbd232c2ed4cf70dc94b59823ad9e37bc04d0b866baac8af\"\r\nX-Cache: TCP_HIT\r\nX-Powered-By: ASP.NET\r\nx-content-type-options: nosniff\r\nX-MSEdge-Ref: Ref A: 3B8934E4EA6548BA96C16402AFE1C54A Ref B: TPE31EDGE0418 Ref C: 2026-04-08T09:29:43Z\r\nDate: Wed, 08 Apr 2026 09:29:42 GMT", 
+                "host": "oneocsp.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/efbce2ebde438d2e09a44a239fa310136f122140", 
+                "sport": 49858, 
+                "method": "GET", 
+                "md5": "e22950c9a9fef3a8dedd503b05e09bd6"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/4b53854d2d432f347c97cfafcfee6b98e8e48626", 
+                    "sha1": "4b53854d2d432f347c97cfafcfee6b98e8e48626", 
+                    "md5": "3b291c6445e7807379a567bbb378c267"
+                }, 
+                "sha1": "4b53854d2d432f347c97cfafcfee6b98e8e48626", 
+                "protocol": "http", 
+                "dst": "204.79.197.203", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAOQpOPJdxRqZsAAAAAAA4%3D HTTP/1.1\r\nCache-Control: max-age = 86400\r\nConnection: Keep-Alive\r\nAccept: */*\r\nIf-Modified-Since: Thu, 02 Apr 2026 00:00:00 GMT\r\nIf-None-Match: \"7924b67b9b0011e30a97667951f3813979b43762c3812424e90ea355e5242224\"\r\nUser-Agent: Microsoft-CryptoAPI/10.0\r\nHost: oneocsp.microsoft.com", 
+                "uri": "/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBR0TBEVYklX7A9yLoLD9hqmCWDxFgQU3pGGSLehMVkx8UtfB6nciHnaqHYCEzMAAAAOQpOPJdxRqZsAAAAAAA4%3D", 
+                "response": "HTTP/1.1 200 OK\r\nCache-Control: max-age=86400\r\nContent-Length: 2280\r\nContent-Type: application/ocsp-response\r\nExpires: Sun, 17 May 2026 07:57:31 GMT\r\nLast-Modified: Tue, 07 Apr 2026 00:00:00 GMT\r\nETag: \"a4012798b9537689aac5331ae8eb4ca0f9bf5b9ef41ae79373d30fae46874f9f\"\r\nX-Cache: TCP_HIT\r\nX-Powered-By: ASP.NET\r\nx-content-type-options: nosniff\r\nX-MSEdge-Ref: Ref A: E5665CB7006E4CA5B78CBD94F95970BC Ref B: TPE31EDGE0418 Ref C: 2026-04-08T09:29:43Z\r\nDate: Wed, 08 Apr 2026 09:29:42 GMT", 
+                "host": "oneocsp.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/4b53854d2d432f347c97cfafcfee6b98e8e48626", 
+                "sport": 49858, 
+                "method": "GET", 
+                "md5": "3b291c6445e7807379a567bbb378c267"
+            }, 
+            {
+                "status": 403, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/4d7b3cb41e90618358d0ee066c45c76227a13747", 
+                    "sha1": "4d7b3cb41e90618358d0ee066c45c76227a13747", 
+                    "md5": "9fe3cb2b7313dc79bb477bc8fde184a7"
+                }, 
+                "sha1": "4d7b3cb41e90618358d0ee066c45c76227a13747", 
+                "protocol": "http", 
+                "dst": "109.61.38.38", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /filestreamingservice/files/e08d98cb-aa18-4891-a4f4-b1c1361c5396?P1=1775633288&P2=404&P3=2&P4=c%2bJf2tMzdXLOfDijRSBH96WwnS%2bDpf125fTiaqZKNr3dMEqzI2NHfOCejCDYxx%2fdG34aRGwMtI9NdRFdhMQP0g%3d%3d HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nRange: bytes=0-1\r\nUser-Agent: Microsoft-Delivery-Optimization/10.0\r\nMS-CV: afLeUxQ34UqPxz1Y.1.7.9.1.10.6.6.3.1.1\r\nContent-Length: 0\r\nHost: 4.tlu.dl.delivery.mp.microsoft.com", 
+                "uri": "/filestreamingservice/files/e08d98cb-aa18-4891-a4f4-b1c1361c5396?P1=1775633288&P2=404&P3=2&P4=c%2bJf2tMzdXLOfDijRSBH96WwnS%2bDpf125fTiaqZKNr3dMEqzI2NHfOCejCDYxx%2fdG34aRGwMtI9NdRFdhMQP0g%3d%3d", 
+                "response": "HTTP/1.1 403 Forbidden\r\nServer: nginx\r\nDate: Wed, 08 Apr 2026 09:29:55 GMT\r\nContent-Type: text/html\r\nContent-Length: 146\r\nConnection: keep-alive\r\ntraceparent: 00-1ad0170a345aebe08367946a7ccca689-da20b241d9b219f1-01\r\nX-ID: cc1-hw-edge-gc24\r\nX-CCC: JP\r\nX-CID: 4", 
+                "host": "4.tlu.dl.delivery.mp.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/4d7b3cb41e90618358d0ee066c45c76227a13747", 
+                "sport": 49860, 
+                "method": "GET", 
+                "md5": "9fe3cb2b7313dc79bb477bc8fde184a7"
+            }, 
+            {
+                "status": 206, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/0f249e4e5aa1c61aec7276f8653a07588c89789c", 
+                    "sha1": "0f249e4e5aa1c61aec7276f8653a07588c89789c", 
+                    "md5": "7a663caea1b722a63dc2868158ed584d"
+                }, 
+                "sha1": "0f249e4e5aa1c61aec7276f8653a07588c89789c", 
+                "protocol": "http", 
+                "dst": "109.61.38.38", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /filestreamingservice/files/ac9b589c-5f10-41e1-895d-8cb3c69c7882?P1=1775641528&P2=404&P3=2&P4=AP1IgWyYtlq7MHDUbf3hCzso3MAgbYzvTXHhCL6el4fSBsZTbAOQBbAE5MoqHiuSUKkPxhdzgSxQAYCAJFVMyA%3d%3d HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nRange: bytes=0-1\r\nUser-Agent: Microsoft-Delivery-Optimization/10.0\r\nMS-CV: afLeUxQ34UqPxz1Y.1.7.9.1.10.4.7.3.1.1\r\nContent-Length: 0\r\nHost: 4.tlu.dl.delivery.mp.microsoft.com", 
+                "uri": "/filestreamingservice/files/ac9b589c-5f10-41e1-895d-8cb3c69c7882?P1=1775641528&P2=404&P3=2&P4=AP1IgWyYtlq7MHDUbf3hCzso3MAgbYzvTXHhCL6el4fSBsZTbAOQBbAE5MoqHiuSUKkPxhdzgSxQAYCAJFVMyA%3d%3d", 
+                "response": "HTTP/1.1 206 Partial Content\r\nServer: nginx\r\nDate: Wed, 08 Apr 2026 09:29:55 GMT\r\nContent-Type: application/octet-stream\r\nContent-Length: 2\r\nConnection: keep-alive\r\ntraceparent: 00-4456eb9b16b9945642b11a9de0ff0e0d-f8b014c853ad2fd1-01\r\nCache-Control: public, max-age=17280000\r\nX-AspNetMvc-Version: 5.3\r\nMS-CorrelationId: 6e3ba606-2ba0-4e4f-9d17-21b8f431796d\r\nMS-RequestId: 8375aca0-621f-44af-be2c-bc0c9ffad988\r\nMS-CV: QuxSMRsP9U2Fv2Lu.2.4.1.1.7.0\r\nX-AspNet-Version: 4.0.30319\r\nX-Powered-By: ASP.NET\r\nX-Powered-By: ARR/3.0\r\nX-Powered-By: ASP.NET\r\nLast-Modified: Wed, 04 May 2022 17:08:00 GMT\r\nETag: \"Yg2PEucKD0lI9L/ixMNBNWlQ6+c=\"\r\nX-ID: cc1-hw-edge-gc21\r\nAge: 32444\r\nX-CCC: JP\r\nX-CID: 4\r\nCache: HIT\r\nX-Cached-Since: 2026-04-08T00:29:11+00:00\r\nContent-Range: bytes 0-1/588497405", 
+                "host": "4.tlu.dl.delivery.mp.microsoft.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/0f249e4e5aa1c61aec7276f8653a07588c89789c", 
+                "sport": 49861, 
+                "method": "GET", 
+                "md5": "7a663caea1b722a63dc2868158ed584d"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/8da46a4b85a5bdfc1721f1f24f484e486588f201", 
+                    "sha1": "8da46a4b85a5bdfc1721f1f24f484e486588f201", 
+                    "md5": "9996a75905cc22d0352f14e0bddc1609"
+                }, 
+                "sha1": "8da46a4b85a5bdfc1721f1f24f484e486588f201", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /c/msdownload/update/others/2026/04/45054492_8da46a4b85a5bdfc1721f1f24f484e486588f201.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/c/msdownload/update/others/2026/04/45054492_8da46a4b85a5bdfc1721f1f24f484e486588f201.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 7287\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Tue, 07 Apr 2026 21:25:28 GMT\r\nETag: \"0d47ed5c6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:28 GMT\r\nVia: 1.1 varnish\r\nAge: 42233\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 51854\r\nX-Timer: S1775640628.084013,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/8da46a4b85a5bdfc1721f1f24f484e486588f201", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "9996a75905cc22d0352f14e0bddc1609"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/a4692936170dd5b7e147a58734d0a705b58ed455", 
+                    "sha1": "a4692936170dd5b7e147a58734d0a705b58ed455", 
+                    "md5": "73808964f0f93f2d755d6d497894d4bc"
+                }, 
+                "sha1": "a4692936170dd5b7e147a58734d0a705b58ed455", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /c/msdownload/update/others/2026/04/45054506_a4692936170dd5b7e147a58734d0a705b58ed455.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/c/msdownload/update/others/2026/04/45054506_a4692936170dd5b7e147a58734d0a705b58ed455.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 7281\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Tue, 07 Apr 2026 21:25:28 GMT\r\nETag: \"0d47ed5c6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:28 GMT\r\nVia: 1.1 varnish\r\nAge: 42234\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 51956\r\nX-Timer: S1775640628.209689,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/a4692936170dd5b7e147a58734d0a705b58ed455", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "73808964f0f93f2d755d6d497894d4bc"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/e0ff2f45b86448e5ec4b57bd16b9cf76fb17b5fb", 
+                    "sha1": "e0ff2f45b86448e5ec4b57bd16b9cf76fb17b5fb", 
+                    "md5": "6af00a9dc226b217a8611889939b10ff"
+                }, 
+                "sha1": "e0ff2f45b86448e5ec4b57bd16b9cf76fb17b5fb", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /c/msdownload/update/others/2026/04/45054499_e0ff2f45b86448e5ec4b57bd16b9cf76fb17b5fb.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/c/msdownload/update/others/2026/04/45054499_e0ff2f45b86448e5ec4b57bd16b9cf76fb17b5fb.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 7315\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Tue, 07 Apr 2026 21:25:28 GMT\r\nETag: \"0d47ed5c6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:28 GMT\r\nVia: 1.1 varnish\r\nAge: 42233\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 51965\r\nX-Timer: S1775640628.290409,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/e0ff2f45b86448e5ec4b57bd16b9cf76fb17b5fb", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "6af00a9dc226b217a8611889939b10ff"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/34dc32bd9ac93c5ccde648064be95b130c478f36", 
+                    "sha1": "34dc32bd9ac93c5ccde648064be95b130c478f36", 
+                    "md5": "d0baa8ecbc2641fd16eb96440f8dd096"
+                }, 
+                "sha1": "34dc32bd9ac93c5ccde648064be95b130c478f36", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /d/msdownload/update/others/2026/04/45053687_34dc32bd9ac93c5ccde648064be95b130c478f36.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/d/msdownload/update/others/2026/04/45053687_34dc32bd9ac93c5ccde648064be95b130c478f36.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 7323\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Tue, 07 Apr 2026 18:31:51 GMT\r\nETag: \"80c53cdbcc6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:28 GMT\r\nVia: 1.1 varnish\r\nAge: 53514\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 47227\r\nX-Timer: S1775640628.371677,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/34dc32bd9ac93c5ccde648064be95b130c478f36", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "d0baa8ecbc2641fd16eb96440f8dd096"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/e44d468ea60ab9b45a7c525558b46a8d4717b760", 
+                    "sha1": "e44d468ea60ab9b45a7c525558b46a8d4717b760", 
+                    "md5": "9bfae50ab67106cf51af8953b7418efb"
+                }, 
+                "sha1": "e44d468ea60ab9b45a7c525558b46a8d4717b760", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /d/msdownload/update/others/2026/04/45053686_e44d468ea60ab9b45a7c525558b46a8d4717b760.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/d/msdownload/update/others/2026/04/45053686_e44d468ea60ab9b45a7c525558b46a8d4717b760.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 7323\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Tue, 07 Apr 2026 18:31:51 GMT\r\nETag: \"80c53cdbcc6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:28 GMT\r\nVia: 1.1 varnish\r\nAge: 53514\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 47132\r\nX-Timer: S1775640628.451565,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/e44d468ea60ab9b45a7c525558b46a8d4717b760", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "9bfae50ab67106cf51af8953b7418efb"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/3e76748625e336f33a20e15566aebd97ecb2bed8", 
+                    "sha1": "3e76748625e336f33a20e15566aebd97ecb2bed8", 
+                    "md5": "5006f5345d674cf256f63d293928a554"
+                }, 
+                "sha1": "3e76748625e336f33a20e15566aebd97ecb2bed8", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /c/msdownload/update/others/2026/04/45054380_3e76748625e336f33a20e15566aebd97ecb2bed8.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/c/msdownload/update/others/2026/04/45054380_3e76748625e336f33a20e15566aebd97ecb2bed8.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 7321\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Tue, 07 Apr 2026 21:02:31 GMT\r\nETag: \"804d46d9d1c6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:28 GMT\r\nVia: 1.1 varnish\r\nAge: 44635\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 50519\r\nX-Timer: S1775640629.539311,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/3e76748625e336f33a20e15566aebd97ecb2bed8", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "5006f5345d674cf256f63d293928a554"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/07816dd3cfbac40ff4f78c094050081ae1d998f4", 
+                    "sha1": "07816dd3cfbac40ff4f78c094050081ae1d998f4", 
+                    "md5": "b8133d933b6beeb15b0e90f3bf823e52"
+                }, 
+                "sha1": "07816dd3cfbac40ff4f78c094050081ae1d998f4", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /c/msdownload/update/others/2026/04/45054381_07816dd3cfbac40ff4f78c094050081ae1d998f4.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/c/msdownload/update/others/2026/04/45054381_07816dd3cfbac40ff4f78c094050081ae1d998f4.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 7315\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Tue, 07 Apr 2026 21:02:31 GMT\r\nETag: \"804d46d9d1c6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:28 GMT\r\nVia: 1.1 varnish\r\nAge: 44635\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 50615\r\nX-Timer: S1775640629.621758,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/07816dd3cfbac40ff4f78c094050081ae1d998f4", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "b8133d933b6beeb15b0e90f3bf823e52"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/319ea9a86e44267c815f1998a93f0de70ff17865", 
+                    "sha1": "319ea9a86e44267c815f1998a93f0de70ff17865", 
+                    "md5": "2a90b0206d5877d3edd622c1193a6131"
+                }, 
+                "sha1": "319ea9a86e44267c815f1998a93f0de70ff17865", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /d/msdownload/update/others/2026/04/45056995_319ea9a86e44267c815f1998a93f0de70ff17865.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/d/msdownload/update/others/2026/04/45056995_319ea9a86e44267c815f1998a93f0de70ff17865.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 10465\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Wed, 08 Apr 2026 08:08:49 GMT\r\nETag: \"80fe4ee2ec7dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:28 GMT\r\nVia: 1.1 varnish\r\nAge: 4555\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 6866\r\nX-Timer: S1775640629.704582,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/319ea9a86e44267c815f1998a93f0de70ff17865", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "2a90b0206d5877d3edd622c1193a6131"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/f10040c810cebc20b5dd54a6cf2e6b5835907208", 
+                    "sha1": "f10040c810cebc20b5dd54a6cf2e6b5835907208", 
+                    "md5": "82f0efb4e1d2308d76817ec500912d7d"
+                }, 
+                "sha1": "f10040c810cebc20b5dd54a6cf2e6b5835907208", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /d/msdownload/update/others/2026/04/45056889_f10040c810cebc20b5dd54a6cf2e6b5835907208.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/d/msdownload/update/others/2026/04/45056889_f10040c810cebc20b5dd54a6cf2e6b5835907208.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 10331\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Wed, 08 Apr 2026 07:39:29 GMT\r\nETag: \"804efad42ac7dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:28 GMT\r\nVia: 1.1 varnish\r\nAge: 6174\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 8648\r\nX-Timer: S1775640629.790034,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/f10040c810cebc20b5dd54a6cf2e6b5835907208", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "82f0efb4e1d2308d76817ec500912d7d"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/56b5c1af4a689f1f7645701c616a80a1173971f7", 
+                    "sha1": "56b5c1af4a689f1f7645701c616a80a1173971f7", 
+                    "md5": "4b30bc2cafdc58940b52671e1eb00013"
+                }, 
+                "sha1": "56b5c1af4a689f1f7645701c616a80a1173971f7", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /c/msdownload/update/others/2026/04/45056441_56b5c1af4a689f1f7645701c616a80a1173971f7.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/c/msdownload/update/others/2026/04/45056441_56b5c1af4a689f1f7645701c616a80a1173971f7.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 10281\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Wed, 08 Apr 2026 05:30:34 GMT\r\nETag: \"0f98ed218c7dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:28 GMT\r\nVia: 1.1 varnish\r\nAge: 13975\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 18152\r\nX-Timer: S1775640629.884677,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/56b5c1af4a689f1f7645701c616a80a1173971f7", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "4b30bc2cafdc58940b52671e1eb00013"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/300083268d68edbeeb2ece748e317c53bbca5ec3", 
+                    "sha1": "300083268d68edbeeb2ece748e317c53bbca5ec3", 
+                    "md5": "fc90249462602c52a02d00271aa6ccdd"
+                }, 
+                "sha1": "300083268d68edbeeb2ece748e317c53bbca5ec3", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /c/msdownload/update/others/2026/04/45055885_300083268d68edbeeb2ece748e317c53bbca5ec3.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/c/msdownload/update/others/2026/04/45055885_300083268d68edbeeb2ece748e317c53bbca5ec3.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 10437\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Wed, 08 Apr 2026 02:51:11 GMT\r\nETag: \"80f9908e2c7dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:29 GMT\r\nVia: 1.1 varnish\r\nAge: 23514\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 30362\r\nX-Timer: S1775640629.074357,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/300083268d68edbeeb2ece748e317c53bbca5ec3", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "fc90249462602c52a02d00271aa6ccdd"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/4bc74ddd2a95a4f998a4fe1b356c8d0fae0186e8", 
+                    "sha1": "4bc74ddd2a95a4f998a4fe1b356c8d0fae0186e8", 
+                    "md5": "61c6cb7ab263fcf8f8f3dcb86604242c"
+                }, 
+                "sha1": "4bc74ddd2a95a4f998a4fe1b356c8d0fae0186e8", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /d/msdownload/update/others/2026/04/45055174_4bc74ddd2a95a4f998a4fe1b356c8d0fae0186e8.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/d/msdownload/update/others/2026/04/45055174_4bc74ddd2a95a4f998a4fe1b356c8d0fae0186e8.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 10479\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Tue, 07 Apr 2026 23:52:45 GMT\r\nETag: \"8044ba1e9c6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:29 GMT\r\nVia: 1.1 varnish\r\nAge: 34339\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 45207\r\nX-Timer: S1775640629.199359,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/4bc74ddd2a95a4f998a4fe1b356c8d0fae0186e8", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "61c6cb7ab263fcf8f8f3dcb86604242c"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/a78e23e2a3b63d300261b41af591c13b177ffc3c", 
+                    "sha1": "a78e23e2a3b63d300261b41af591c13b177ffc3c", 
+                    "md5": "201242d30ade519081cb836201787ac3"
+                }, 
+                "sha1": "a78e23e2a3b63d300261b41af591c13b177ffc3c", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /c/msdownload/update/others/2026/04/45056341_a78e23e2a3b63d300261b41af591c13b177ffc3c.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/c/msdownload/update/others/2026/04/45056341_a78e23e2a3b63d300261b41af591c13b177ffc3c.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 10483\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Wed, 08 Apr 2026 05:02:48 GMT\r\nETag: \"08c8bf114c7dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:29 GMT\r\nVia: 1.1 varnish\r\nAge: 15714\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 20289\r\nX-Timer: S1775640629.286712,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/a78e23e2a3b63d300261b41af591c13b177ffc3c", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "201242d30ade519081cb836201787ac3"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/af130fbc3ea2550581aff9c0e4c54036a7bbe3b5", 
+                    "sha1": "af130fbc3ea2550581aff9c0e4c54036a7bbe3b5", 
+                    "md5": "2c644960a3ff91d810e92ab58a5037c6"
+                }, 
+                "sha1": "af130fbc3ea2550581aff9c0e4c54036a7bbe3b5", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /d/msdownload/update/others/2026/04/45055322_af130fbc3ea2550581aff9c0e4c54036a7bbe3b5.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/d/msdownload/update/others/2026/04/45055322_af130fbc3ea2550581aff9c0e4c54036a7bbe3b5.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 10435\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Wed, 08 Apr 2026 00:23:56 GMT\r\nETag: \"0f67efcedc6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:29 GMT\r\nVia: 1.1 varnish\r\nAge: 32395\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 41971\r\nX-Timer: S1775640629.378191,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/af130fbc3ea2550581aff9c0e4c54036a7bbe3b5", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "2c644960a3ff91d810e92ab58a5037c6"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/6d53bb0bcdfaa42a152a40444683f69e43fdb649", 
+                    "sha1": "6d53bb0bcdfaa42a152a40444683f69e43fdb649", 
+                    "md5": "471c20df1c76a587e6c856de03793b51"
+                }, 
+                "sha1": "6d53bb0bcdfaa42a152a40444683f69e43fdb649", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /d/msdownload/update/others/2026/04/45055782_6d53bb0bcdfaa42a152a40444683f69e43fdb649.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/d/msdownload/update/others/2026/04/45055782_6d53bb0bcdfaa42a152a40444683f69e43fdb649.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 10465\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Wed, 08 Apr 2026 02:21:09 GMT\r\nETag: \"80987d5cfec6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:29 GMT\r\nVia: 1.1 varnish\r\nAge: 25255\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 32062\r\nX-Timer: S1775640629.472603,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/6d53bb0bcdfaa42a152a40444683f69e43fdb649", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "471c20df1c76a587e6c856de03793b51"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/f7d2807278bca7a955cb4e6b4e838d73401ea78b", 
+                    "sha1": "f7d2807278bca7a955cb4e6b4e838d73401ea78b", 
+                    "md5": "7b4fa385a678a8511fa142681a8fdcd4"
+                }, 
+                "sha1": "f7d2807278bca7a955cb4e6b4e838d73401ea78b", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /d/msdownload/update/others/2026/04/45053786_f7d2807278bca7a955cb4e6b4e838d73401ea78b.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/d/msdownload/update/others/2026/04/45053786_f7d2807278bca7a955cb4e6b4e838d73401ea78b.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 10493\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Tue, 07 Apr 2026 18:31:51 GMT\r\nETag: \"80c53cdbcc6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:29 GMT\r\nVia: 1.1 varnish\r\nAge: 53515\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 47841\r\nX-Timer: S1775640630.566543,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/f7d2807278bca7a955cb4e6b4e838d73401ea78b", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "7b4fa385a678a8511fa142681a8fdcd4"
+            }, 
+            {
+                "status": 200, 
+                "src": "192.168.56.102", 
+                "resp": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/b3d8b49c09dbefae6888415d46a15c5a988df1c9", 
+                    "sha1": "b3d8b49c09dbefae6888415d46a15c5a988df1c9", 
+                    "md5": "4faf02579bb89bc8ccaa54b76bda98c8"
+                }, 
+                "sha1": "b3d8b49c09dbefae6888415d46a15c5a988df1c9", 
+                "protocol": "http", 
+                "dst": "146.75.114.172", 
+                "req": {
+                    "path": "/home/student/.cuckoo/storage/analyses/12/network/da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709", 
+                    "md5": "d41d8cd98f00b204e9800998ecf8427e"
+                }, 
+                "request": "GET /c/msdownload/update/others/2026/04/45054480_b3d8b49c09dbefae6888415d46a15c5a988df1c9.cab HTTP/1.1\r\nConnection: Keep-Alive\r\nAccept: */*\r\nUser-Agent: Windows-Update-Agent/10.0.10011.16384 Client-Protocol/2.0\r\nHost: download.windowsupdate.com", 
+                "uri": "/c/msdownload/update/others/2026/04/45054480_b3d8b49c09dbefae6888415d46a15c5a988df1c9.cab", 
+                "response": "HTTP/1.1 200 OK\r\nConnection: keep-alive\r\nContent-Length: 10471\r\nCache-Control: public,max-age=172800\r\nContent-Type: application/vnd.ms-cab-compressed\r\nLast-Modified: Tue, 07 Apr 2026 21:02:32 GMT\r\nETag: \"0e4ded9d1c6dc1:0\"\r\nAccept-Ranges: bytes\r\nDate: Wed, 08 Apr 2026 09:30:29 GMT\r\nVia: 1.1 varnish\r\nAge: 44636\r\nX-Served-By: cache-nrt-rjtf7700085-NRT\r\nX-Cache: HIT\r\nX-Cache-Hits: 51192\r\nX-Timer: S1775640630.654206,VS0,VE0\r\nX-CID: 3\r\nX-CCC: JP", 
+                "host": "download.windowsupdate.com", 
+                "dport": 80, 
+                "path": "/home/student/.cuckoo/storage/analyses/12/network/b3d8b49c09dbefae6888415d46a15c5a988df1c9", 
+                "sport": 49868, 
+                "method": "GET", 
+                "md5": "4faf02579bb89bc8ccaa54b76bda98c8"
+            }
+        ], 
+        "domains": [
+            {
+                "ip": "", 
+                "domain": "WinDev2004Eval.local"
+            }, 
+            {
+                "ip": "", 
+                "domain": "wpad.local"
+            }, 
+            {
+                "ip": "184.25.121.254", 
+                "domain": "go.microsoft.com"
+            }, 
+            {
+                "ip": "142.250.196.195", 
+                "domain": "c.pki.goog"
+            }, 
+            {
+                "ip": "72.154.7.248", 
+                "domain": "tsfe.trafficshaping.dsp.mp.microsoft.com"
+            }, 
+            {
+                "ip": "92.223.95.95", 
+                "domain": "ctldl.windowsupdate.com"
+            }, 
+            {
+                "ip": "134.33.4.18", 
+                "domain": "fe2cr.update.microsoft.com"
+            }, 
+            {
+                "ip": "13.89.178.26", 
+                "domain": "v10.events.data.microsoft.com"
+            }, 
+            {
+                "ip": "74.178.240.51", 
+                "domain": "fe3cr.delivery.mp.microsoft.com"
+            }, 
+            {
+                "ip": "96.17.2.43", 
+                "domain": "tile-service.weather.microsoft.com"
+            }, 
+            {
+                "ip": "", 
+                "domain": "pti.store.microsoft.com"
+            }, 
+            {
+                "ip": "204.79.197.203", 
+                "domain": "oneocsp.microsoft.com"
+            }, 
+            {
+                "ip": "184.25.120.61", 
+                "domain": "cdn.onenote.net"
+            }, 
+            {
+                "ip": "20.190.166.132", 
+                "domain": "login.live.com"
+            }, 
+            {
+                "ip": "64.233.187.94", 
+                "domain": "update.googleapis.com"
+            }, 
+            {
+                "ip": "92.223.95.95", 
+                "domain": "download.windowsupdate.com"
+            }, 
+            {
+                "ip": "131.107.255.255", 
+                "domain": "dns.msftncsi.com"
+            }
+        ], 
+        "dead_hosts": [
+            [
+                "96.7.102.164", 
+                80
+            ], 
+            [
+                "23.56.24.63", 
+                443
+            ], 
+            [
+                "135.232.92.97", 
+                443
+            ]
+        ], 
+        "sorted_pcap_sha256": "76a6b9d17a25dd3a406e406a0a3fcdc409b5bfd87467eb79f2589f76690be033", 
+        "irc": [], 
+        "https_ex": []
+    }, 
+    "static": {
+        "pdb_path": null, 
+        "pe_imports": [
+            {
+                "imports": [
+                    {
+                        "name": "lstrcmpiW", 
+                        "address": "0x40d008"
+                    }, 
+                    {
+                        "name": "lstrlenW", 
+                        "address": "0x40d00c"
+                    }, 
+                    {
+                        "name": "VerSetConditionMask", 
+                        "address": "0x40d010"
+                    }, 
+                    {
+                        "name": "VerifyVersionInfoW", 
+                        "address": "0x40d014"
+                    }, 
+                    {
+                        "name": "WaitForSingleObject", 
+                        "address": "0x40d018"
+                    }, 
+                    {
+                        "name": "SetThreadPriority", 
+                        "address": "0x40d01c"
+                    }, 
+                    {
+                        "name": "GetCurrentProcessId", 
+                        "address": "0x40d020"
+                    }, 
+                    {
+                        "name": "GetCurrentThreadId", 
+                        "address": "0x40d024"
+                    }, 
+                    {
+                        "name": "OpenThread", 
+                        "address": "0x40d028"
+                    }, 
+                    {
+                        "name": "Thread32First", 
+                        "address": "0x40d02c"
+                    }, 
+                    {
+                        "name": "Thread32Next", 
+                        "address": "0x40d030"
+                    }, 
+                    {
+                        "name": "CloseHandle", 
+                        "address": "0x40d034"
+                    }
+                ], 
+                "dll": "KERNEL32.dll"
+            }, 
+            {
+                "imports": [
+                    {
+                        "name": "SysFreeString", 
+                        "address": "0x40d03c"
+                    }, 
+                    {
+                        "name": "SysAllocString", 
+                        "address": "0x40d040"
+                    }, 
+                    {
+                        "name": "VariantClear", 
+                        "address": "0x40d044"
+                    }, 
+                    {
+                        "name": "VariantInit", 
+                        "address": "0x40d048"
+                    }
+                ], 
+                "dll": "OLEAUT32.dll"
+            }, 
+            {
+                "imports": [
+                    {
+                        "name": "SetThreadToken", 
+                        "address": "0x40d000"
+                    }
+                ], 
+                "dll": "ADVAPI32.dll"
+            }
+        ], 
+        "peid_signatures": null, 
+        "keys": [], 
+        "signature": [], 
+        "pe_timestamp": "2021-09-13 23:04:16", 
+        "pe_exports": [], 
+        "imported_dll_count": 3, 
+        "pe_imphash": "eb68d746c420bd3a83ab3b0473d926ae", 
+        "pe_resources": [], 
+        "pe_versioninfo": [], 
+        "pe_sections": [
+            {
+                "size_of_data": "0x0000b400", 
+                "virtual_address": "0x00001000", 
+                "entropy": 6.55875264897042, 
+                "name": ".text", 
+                "virtual_size": "0x0000b364"
+            }, 
+            {
+                "size_of_data": "0x00003000", 
+                "virtual_address": "0x0000d000", 
+                "entropy": 7.69886879351562, 
+                "name": ".rdata", 
+                "virtual_size": "0x00002e52"
+            }, 
+            {
+                "size_of_data": "0x00008000", 
+                "virtual_address": "0x00010000", 
+                "entropy": 4.2020379317801995, 
+                "name": ".data", 
+                "virtual_size": "0x00008450"
+            }, 
+            {
+                "size_of_data": "0x00000800", 
+                "virtual_address": "0x00019000", 
+                "entropy": 6.057721642246509, 
+                "name": ".reloc", 
+                "virtual_size": "0x000006a0"
+            }
+        ]
+    }, 
+    "debug": {
+        "action": [], 
+        "dbgview": [], 
+        "errors": [], 
+        "log": [], 
+        "cuckoo": [
+            "2026-04-08 17:28:24,602 [cuckoo.core.scheduler] INFO: Task #12: acquired machine win10 (label=win10)\n", 
+            "2026-04-08 17:28:24,602 [cuckoo.core.resultserver] DEBUG: Now tracking machine 192.168.56.102 for task #12\n", 
+            "2026-04-08 17:28:24,603 [cuckoo.core.plugins] DEBUG: Started auxiliary module: Replay\n", 
+            "2026-04-08 17:28:24,611 [cuckoo.auxiliary.sniffer] INFO: Started sniffer with PID 201114 (interface=vboxnet0, host=192.168.56.102)\n", 
+            "2026-04-08 17:28:24,612 [cuckoo.core.plugins] DEBUG: Started auxiliary module: Sniffer\n", 
+            "2026-04-08 17:28:24,645 [cuckoo.machinery.virtualbox] DEBUG: Starting vm win10\n", 
+            "2026-04-08 17:28:24,783 [cuckoo.machinery.virtualbox] DEBUG: Restoring virtual machine win10 to Snapshot1\n", 
+            "2026-04-08 17:28:31,086 [cuckoo.core.guest] INFO: Starting analysis #12 on guest (id=win10, ip=192.168.56.102)\n", 
+            "2026-04-08 17:28:32,090 [cuckoo.core.guest] DEBUG: win10: not ready yet\n", 
+            "2026-04-08 17:28:33,092 [cuckoo.core.guest] DEBUG: win10: not ready yet\n", 
+            "2026-04-08 17:28:33,986 [cuckoo.core.guest] INFO: Guest is running Cuckoo Agent 0.10 (id=win10, ip=192.168.56.102)\n", 
+            "2026-04-08 17:28:34,004 [cuckoo.core.guest] DEBUG: Uploading analyzer to guest (id=win10, ip=192.168.56.102, monitor=latest, size=3884763)\n", 
+            "2026-04-08 17:28:42,913 [cuckoo.core.resultserver] DEBUG: Task #12: live log analysis.log initialized.\n", 
+            "2026-04-08 17:28:44,469 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:28:49,532 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:28:54,591 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:28:59,637 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:04,697 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:09,745 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:14,786 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:19,830 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:24,882 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:29,943 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:34,985 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:40,047 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:45,100 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:50,178 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:29:55,232 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:00,288 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:05,332 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:10,385 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:15,438 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:20,478 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:25,523 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:30,571 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:35,619 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:40,660 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:45,775 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:50,821 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:30:55,868 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:31:00,906 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:31:10,949 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:10,951 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:31:16,959 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:22,968 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:28,982 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:34,086 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:37,668 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:37,670 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:31:40,737 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:43,809 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:46,880 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:49,952 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:53,028 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:53,031 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:31:56,100 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:31:59,174 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:02,245 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:05,312 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:08,385 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:08,387 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:32:11,461 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:14,535 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:17,601 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:20,677 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:23,745 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:23,747 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:32:26,816 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:29,889 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:32,960 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:36,033 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:39,105 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:39,107 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:32:42,177 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:45,249 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:48,320 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:51,392 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:54,465 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:32:54,467 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:32:57,537 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:00,608 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:03,681 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:06,752 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:09,825 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:09,827 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:33:12,896 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:15,970 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:19,041 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:22,113 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:25,186 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:25,187 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:33:28,257 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:31,329 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:34,401 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:37,473 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:40,544 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:40,546 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:33:43,617 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:46,688 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:49,761 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:52,833 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:55,905 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:33:55,907 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:33:58,976 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:02,049 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:05,120 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:08,193 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:11,267 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:11,269 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:34:14,340 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:17,408 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:20,481 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:23,553 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:26,624 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:26,625 [cuckoo.core.guest] DEBUG: win10: analysis #12 still processing\n", 
+            "2026-04-08 17:34:29,697 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:32,769 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:35,841 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:38,912 [cuckoo.core.guest] WARNING: Virtual Machine /status failed. This can indicate the guest losing network connectivity\n", 
+            "2026-04-08 17:34:39,917 [cuckoo.core.guest] INFO: win10: end of analysis reached!\n", 
+            "2026-04-08 17:34:39,932 [cuckoo.core.plugins] DEBUG: Stopped auxiliary module: Replay\n", 
+            "2026-04-08 17:34:39,981 [cuckoo.core.plugins] DEBUG: Stopped auxiliary module: Sniffer\n", 
+            "2026-04-08 17:34:39,981 [cuckoo.machinery.virtualbox] DEBUG: Stopping vm win10\n", 
+            "2026-04-08 17:34:41,319 [cuckoo.core.resultserver] DEBUG: Stopped tracking machine 192.168.56.102 for task #12\n", 
+            "2026-04-08 17:34:41,319 [cuckoo.core.resultserver] DEBUG: Cancel <Context for LOG> for task 12\n", 
+            "2026-04-08 17:34:41,331 [cuckoo.core.scheduler] DEBUG: Released database task #12\n", 
+            "2026-04-08 17:34:41,357 [cuckoo.core.plugins] DEBUG: Executed processing module \"AnalysisInfo\" for task #12\n", 
+            "2026-04-08 17:34:41,358 [cuckoo.processing.behavior] WARNING: Analysis results folder does not contain any behavior log files.\n", 
+            "2026-04-08 17:34:41,358 [cuckoo.core.plugins] DEBUG: Executed processing module \"BehaviorAnalysis\" for task #12\n", 
+            "2026-04-08 17:34:41,358 [cuckoo.core.plugins] DEBUG: Executed processing module \"Dropped\" for task #12\n", 
+            "2026-04-08 17:34:41,358 [cuckoo.core.plugins] DEBUG: Executed processing module \"DroppedBuffer\" for task #12\n", 
+            "2026-04-08 17:34:41,385 [cuckoo.core.plugins] DEBUG: Executed processing module \"MetaInfo\" for task #12\n", 
+            "2026-04-08 17:34:41,385 [cuckoo.core.plugins] DEBUG: Executed processing module \"ProcessMemory\" for task #12\n", 
+            "2026-04-08 17:34:41,385 [cuckoo.core.plugins] DEBUG: Executed processing module \"Procmon\" for task #12\n", 
+            "2026-04-08 17:34:41,385 [cuckoo.core.plugins] DEBUG: Executed processing module \"Screenshots\" for task #12\n", 
+            "2026-04-08 17:34:41,785 [cuckoo.core.plugins] DEBUG: Executed processing module \"Static\" for task #12\n", 
+            "2026-04-08 17:34:41,796 [cuckoo.core.plugins] DEBUG: Executed processing module \"Strings\" for task #12\n", 
+            "2026-04-08 17:34:41,801 [cuckoo.core.plugins] DEBUG: Executed processing module \"TargetInfo\" for task #12\n", 
+            "2026-04-08 17:34:53,529 [cuckoo.core.plugins] DEBUG: Executed processing module \"NetworkAnalysis\" for task #12\n", 
+            "2026-04-08 17:34:53,529 [cuckoo.core.plugins] DEBUG: Executed processing module \"Extracted\" for task #12\n", 
+            "2026-04-08 17:34:53,530 [cuckoo.core.plugins] DEBUG: Executed processing module \"TLSMasterSecrets\" for task #12\n", 
+            "2026-04-08 17:34:53,531 [cuckoo.core.plugins] DEBUG: Execut"
+        ]
+    }, 
+    "strings": [
+        "!This HKMU DDoS on 6 Juneun in DOS mode.", 
+        "`.rdata", 
+        "@.data", 
+        ".reloc", 
+        "PSh4bA", 
+        "u0j Wh", 
+        "tJj.Xf", 
+        "VVVVVPQ", 
+        "t8VVVh", 
+        "VVVVVWQ", 
+        "QQQQQQQP", 
+        "jZf@Yf", 
+        "XSVWj\"", 
+        "SVu:W3", 
+        "SSSSSSSSj", 
+        "YY_^[]", 
+        "YYt@hx", 
+        "OH_^[]", 
+        "3^83^`3", 
+        "3F(3FP3Fx3", 
+        "3N,3NT3N|3", 
+        "3V<3Vd3", 
+        "~ 3~H3~p3", 
+        "3^@3^h3", 
+        "3F03FX3", 
+        "3N43N\\3", 
+        "3VD3Vl3", 
+        "^$3^L3^t3", 
+        "cV-D\u001f1$N1[", 
+        "3E\\ /XGFQ", 
+        "*12WOB", 
+        "9QB:`PG", 
+        ">B/7G04V/;*>H+)2", 
+        "\"H99]a", 
+        "R7QWZ^-", 
+        "\\E-,X&a", 
+        "&@.*4SD", 
+        ".'b]_ZU\u001f8", 
+        ".EB'7[T4J", 
+        "J(a49IKR99>P", 
+        "[C<FY9,A1^791<4", 
+        "D+YXJ,$ZVB%H-b*", 
+        "expand 32-byte kexpand 16-byte k", 
+        "=j&&LZ66lA??~", 
+        "}{))R>", 
+        "f\"\"D~**T", 
+        "V22dN::t", 
+        "o%%Jr..\\$", 
+        "&&Lj66lZ??~A", 
+        "99rKJJ", 
+        "==zGdd", 
+        "\"\"Df**T~", 
+        ";22dV::tN", 
+        "$$Hl\\\\", 
+        "C77nYmm", 
+        "%%Jo..\\r", 
+        "\u001f\u001f>!KK", 
+        "55j_WW", 
+        "&Lj&6lZ6?~A?", 
+        "~=zG=d", 
+        "\"Df\"*T~*", 
+        "2dV2:tN:", 
+        "x%Jo%.\\r.", 
+        "t\u001f>!\u001fK", 
+        "a5j_5W", 
+        "ggV}++", 
+        "Lj&&lZ66~A??", 
+        "bS11*?", 
+        "Xt,,4.", 
+        "RRvM;;", 
+        "MMfU33", 
+        "PPxD<<%", 
+        "Bc!! 0", 
+        "~~zG==", 
+        "Df\"\"T~**;", 
+        "dV22tN::", 
+        "xxJo%%\\r..8$", 
+        "tt>!\u001f\u001f", 
+        "pp|B>>q", 
+        "aaj_55", 
+        "UUPx((", 
+        "cccc||||wwww{{{{", 
+        "kkkkoooo", 
+        "gggg++++", 
+        "YYYYGGGG", 
+        "&&&&6666????", 
+        "nnnnZZZZ", 
+        "RRRR;;;;", 
+        "[[[[jjjj", 
+        "9999JJJJLLLLXXXX", 
+        "CCCCMMMM3333", 
+        "PPPP<<<<", 
+        "~~~~====dddd]]]]", 
+        "ssss````", 
+        "\"\"\"\"****", 
+        "2222::::", 
+        "$$$$\\\\\\\\", 
+        "7777mmmm", 
+        "llllVVVV", 
+        "eeeezzzz", 
+        "xxxx%%%%....", 
+        "tttt\u001f\u001f\u001f\u001fKKKK", 
+        "pppp>>>>", 
+        "ffffHHHH", 
+        "aaaa5555WWWW", 
+        "UUUU((((", 
+        "BBBBhhhhAAAA", 
+        "='9-6d", 
+        "_jbF~T", 
+        "11#?*0", 
+        ",4$8_@", 
+        "t\\lHBW", 
+        "QPeA~S", 
+        ">4$8,@", 
+        "p\\lHtW", 
+        "+HpXhE", 
+        "T[$:.6", 
+        "00006666", 
+        "CCCCDDDD", 
+        "TTTT{{{{", 
+        "####====", 
+        "ffff((((", 
+        "vvvv[[[[", 
+        "IIIImmmm", 
+        "%%%%rrrr", 
+        "]]]]eeee", 
+        "llllppppHHHHPPPP", 
+        "FFFFWWWW", 
+        "kkkk::::", 
+        "AAAAOOOOgggg", 
+        "tttt\"\"\"\"", 
+        "nnnnGGGG", 
+        "VVVV>>>>KKKK", 
+        "yyyy    ", 
+        "YYYY''''", 
+        "____````QQQQ", 
+        ";;;;MMMM", 
+        "ccccUUUU!!!!", 
+        "CloseHandle", 
+        "WaitForSingleObject", 
+        "lstrcmpiW", 
+        "lstrlenW", 
+        "VerSetConditionMask", 
+        "VerifyVersionInfoW", 
+        "SetThreadPriority", 
+        "GetCurrentProcessId", 
+        "GetCurrentThreadId", 
+        "OpenThread", 
+        "Thread32First", 
+        "Thread32Next", 
+        "KERNEL32.dll", 
+        "OLEAUT32.dll", 
+        "SetThreadToken", 
+        "ADVAPI32.dll", 
+        "NGdg7FdFABnUiCP1kovFN75uMyo929Qd\\", 
+        "1L:89b/UK", 
+        "T:5dZA", 
+        "}@mp>d", 
+        "r/`YK<", 
+        "gJ|_(]g", 
+        "b_>3iW", 
+        "!B.mn|h", 
+        "{eblgsN", 
+        "Aa`i++", 
+        "Z[D:H#~", 
+        "TK|:shk", 
+        ",]*Qw`V", 
+        "/p[tEB'6", 
+        ">Yat y", 
+        "^uq@E7-", 
+        "h'9~R@", 
+        "}0cT}v", 
+        "xXOZ[3", 
+        "}Uu1YY", 
+        "JS=k\u001fu", 
+        "G0Z0m0", 
+        "2)2D2[2v2", 
+        "4 4(40484@4H4P4", 
+        "5#5=5Z5t5", 
+        "7+7A7y7", 
+        "7,8@8J8]8g8q8", 
+        ":$:::K:~:", 
+        ";#;,;A;F;W;d;w;", 
+        "0!0H0P0^0", 
+        "1\u001f111>1J1s1", 
+        "1Z3g3t3", 
+        "4\"4E475", 
+        "5\"6=6g6", 
+        "787Y7{7", 
+        "7#8-878A8K8U8_8", 
+        "9\"9<9O9Z9`9z9", 
+        ":5;f;k;q;", 
+        "5-5b5s5", 
+        ":&:,:6:S:k:", 
+        ";$;f;x;", 
+        "<U<o<x<", 
+        "=@=N=p=z=", 
+        "> >%>*>", 
+        "223L3]3|3", 
+        "374V4v4", 
+        "5-6B6Y6l6x6", 
+        "8(8I8f8t8", 
+        "8Z9k9v9", 
+        "0-020<0[0o0{0", 
+        "1=2X2t2y2", 
+        "3=3S3z3", 
+        "6!6+616}6", 
+        "6 7&7J7U7`7", 
+        "8$9W9~9", 
+        "5?5k5r5", 
+        "7e8j8z8", 
+        "9%:V:V;`;g;n;u;|;", 
+        ">#>.>=>v>", 
+        "?>?R?l?{?", 
+        "5@5J5c5~5", 
+        "6\u001f7O7u7", 
+        "3(323O3V3c3p3", 
+        "3!4+474D4a4h4u4", 
+        "5\"5,5F5P5]5j5", 
+        "6.6A6V6", 
+        "7\"7L7b7v7", 
+        "7@8W8k8w8", 
+        ":\":.:^:", 
+        ";D;U;e;t;", 
+        "D00262r2", 
+        "d4h4l4p4t4x4", 
+        "TargetInstance", 
+        "__CLASS", 
+        "Win32_Service", 
+        "Running", 
+        "GetOwner", 
+        "Domain", 
+        "Win32_Process", 
+        "__PATH", 
+        "ntuser", 
+        "ServicesActive", 
+        "Terminate", 
+        "Reason", 
+        "StopService", 
+        "__ProviderArchitecture"
+    ], 
+    "metadata": {
+        "output": {
+            "pcap": {
+                "basename": "dump.pcap", 
+                "sha256": "e81270a39698a1a1c86e06062d3b24150f694c4925df531ec9761d79ec93ed4f", 
+                "dirname": ""
+            }
+        }
+    }
+}

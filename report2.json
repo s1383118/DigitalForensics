@@ -1,0 +1,800 @@
+{
+    "info": {
+        "added": 1775699795.281739, 
+        "started": 1775699796.219116, 
+        "duration": 221, 
+        "ended": 1775700017.597715, 
+        "owner": null, 
+        "score": 1.4, 
+        "id": 42, 
+        "category": "file", 
+        "git": {
+            "head": "13cbe0d9e457be3673304533043e992ead1ea9b2", 
+            "fetch_head": "13cbe0d9e457be3673304533043e992ead1ea9b2"
+        }, 
+        "monitor": "2deb9ccd75d5a7a3fe05b2625b03a8639d6ee36b", 
+        "package": "exe", 
+        "route": "none", 
+        "custom": null, 
+        "machine": {
+            "status": "stopped", 
+            "name": "win7", 
+            "label": "win7", 
+            "manager": "VirtualBox", 
+            "started_on": "2026-04-09 01:56:36", 
+            "shutdown_on": "2026-04-09 02:00:17"
+        }, 
+        "platform": "windows", 
+        "version": "2.0.7", 
+        "options": "procmemdump=yes,route=none"
+    }, 
+    "signatures": [
+        {
+            "families": [], 
+            "description": "The binary likely contains encrypted or compressed data indicative of a packer", 
+            "severity": 2, 
+            "ttp": {
+                "T1045": {
+                    "short": "Software Packing", 
+                    "long": "Software packing is a method of compressing or encrypting an executable. Packing an executable changes the file signature in an attempt to avoid signature-based detection. Most decompression techniques decompress the executable code in memory."
+                }
+            }, 
+            "markcount": 1, 
+            "references": [
+                "http://www.forensickb.com/2013/03/file-entropy-explained.html", 
+                "http://virii.es/U/Using%20Entropy%20Analysis%20to%20Find%20Encrypted%20and%20Packed%20Malware.pdf"
+            ], 
+            "marks": [
+                {
+                    "entropy": 7.69886879351562, 
+                    "section": {
+                        "size_of_data": "0x00003000", 
+                        "virtual_address": "0x0000d000", 
+                        "entropy": 7.69886879351562, 
+                        "name": ".rdata", 
+                        "virtual_size": "0x00002e52"
+                    }, 
+                    "type": "generic", 
+                    "description": "A section with a high entropy has been found"
+                }
+            ], 
+            "name": "packer_entropy"
+        }, 
+        {
+            "families": [], 
+            "description": "Connects to an IP address that is no longer responding to requests (legitimate services will remain up-and-running usually)", 
+            "severity": 5, 
+            "ttp": {}, 
+            "markcount": 1, 
+            "references": [], 
+            "marks": [
+                {
+                    "category": "dead_host", 
+                    "ioc": "135.233.45.220:80", 
+                    "type": "ioc", 
+                    "description": null
+                }
+            ], 
+            "name": "dead_host"
+        }
+    ], 
+    "target": {
+        "category": "file", 
+        "file": {
+            "yara": [], 
+            "sha1": "b0bdbebb93abe1c437d9b8f243368ca0de74603a", 
+            "name": "project.exe", 
+            "type": "PE32 executable (GUI) Intel 80386, for MS Windows", 
+            "sha256": "c7d0fa4e911df7241f9385a109ad4814d10fb640bb8151e7d1abeec1065bcacd", 
+            "urls": [], 
+            "crc32": "37C16FCA", 
+            "path": "/home/student/.cuckoo/storage/binaries/c7d0fa4e911df7241f9385a109ad4814d10fb640bb8151e7d1abeec1065bcacd", 
+            "ssdeep": null, 
+            "size": 94208, 
+            "sha512": "c052dd76b90cad8b5d40409d00ef41d3e75439edab7e6cb79d60ec98bd17af172e4e56fa031bf1cd5256d7baa0f6ea13648044da641df90e992f36432fe0d64a", 
+            "md5": "b66ef055f69d2d1a1d8a6f7128cc34a4"
+        }
+    }, 
+    "network": {
+        "tls": [], 
+        "udp": [
+            {
+                "src": "192.168.56.103", 
+                "dst": "192.168.56.1", 
+                "offset": 16890, 
+                "time": 7.405448913574219, 
+                "dport": 137, 
+                "sport": 137
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "192.168.56.255", 
+                "offset": 28986, 
+                "time": 6.283396005630493, 
+                "dport": 137, 
+                "sport": 137
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "192.168.56.255", 
+                "offset": 36330, 
+                "time": 12.38825011253357, 
+                "dport": 138, 
+                "sport": 138
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "224.0.0.252", 
+                "offset": 44556, 
+                "time": 3.1382060050964355, 
+                "dport": 5355, 
+                "sport": 50183
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "224.0.0.252", 
+                "offset": 44884, 
+                "time": 4.734029054641724, 
+                "dport": 5355, 
+                "sport": 50195
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "224.0.0.252", 
+                "offset": 45212, 
+                "time": 4.069056034088135, 
+                "dport": 5355, 
+                "sport": 54112
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "224.0.0.252", 
+                "offset": 45616, 
+                "time": 3.4708070755004883, 
+                "dport": 5355, 
+                "sport": 54592
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "224.0.0.252", 
+                "offset": 45944, 
+                "time": 8.912806987762451, 
+                "dport": 5355, 
+                "sport": 56530
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "224.0.0.252", 
+                "offset": 46348, 
+                "time": 6.217660903930664, 
+                "dport": 5355, 
+                "sport": 57701
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "224.0.0.252", 
+                "offset": 46676, 
+                "time": 6.2638421058654785, 
+                "dport": 5355, 
+                "sport": 58588
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "224.0.0.252", 
+                "offset": 46996, 
+                "time": 4.2139060497283936, 
+                "dport": 5355, 
+                "sport": 59740
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "224.0.0.252", 
+                "offset": 47316, 
+                "time": 171.39225912094116, 
+                "dport": 5355, 
+                "sport": 60076
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "224.0.0.252", 
+                "offset": 47636, 
+                "time": 2.8212621212005615, 
+                "dport": 5355, 
+                "sport": 61228
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "239.255.255.250", 
+                "offset": 47964, 
+                "time": 6.1763200759887695, 
+                "dport": 1900, 
+                "sport": 59743
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "8.8.8.8", 
+                "offset": 51402, 
+                "time": 4.061988115310669, 
+                "dport": 53, 
+                "sport": 50266
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "8.8.8.8", 
+                "offset": 51604, 
+                "time": 174.08461809158325, 
+                "dport": 53, 
+                "sport": 50720
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "8.8.8.8", 
+                "offset": 51918, 
+                "time": 8.905258893966675, 
+                "dport": 53, 
+                "sport": 51095
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "8.8.8.8", 
+                "offset": 52120, 
+                "time": 4.904565095901489, 
+                "dport": 53, 
+                "sport": 53552
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "8.8.8.8", 
+                "offset": 52395, 
+                "time": 9.08976697921753, 
+                "dport": 53, 
+                "sport": 56069
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "8.8.8.8", 
+                "offset": 52595, 
+                "time": 9.098835945129395, 
+                "dport": 53, 
+                "sport": 62619
+            }, 
+            {
+                "src": "192.168.56.103", 
+                "dst": "8.8.8.8", 
+                "offset": 52807, 
+                "time": 6.217427968978882, 
+                "dport": 53, 
+                "sport": 64660
+            }
+        ], 
+        "dns_servers": [
+            "8.8.8.8"
+        ], 
+        "http": [], 
+        "icmp": [], 
+        "smtp": [], 
+        "tcp": [], 
+        "smtp_ex": [], 
+        "mitm": [], 
+        "hosts": [
+            "135.233.45.220", 
+            "8.8.8.8"
+        ], 
+        "pcap_sha256": "fcbe7246772d76c694fecc07d310341cd4bb3c34ad5ce93d53179bef805f13f3", 
+        "dns": [
+            {
+                "type": "AAAA", 
+                "request": "dns.msftncsi.com", 
+                "answers": [
+                    {
+                        "data": "fd3e:4f5a:5b81::1", 
+                        "type": "AAAA"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "watson.microsoft.com", 
+                "answers": [
+                    {
+                        "data": "onedsblobvmssprdcus01.centralus.cloudapp.azure.com", 
+                        "type": "CNAME"
+                    }, 
+                    {
+                        "data": "135.233.45.220", 
+                        "type": "A"
+                    }, 
+                    {
+                        "data": "legacywatson.trafficmanager.net", 
+                        "type": "CNAME"
+                    }
+                ]
+            }, 
+            {
+                "type": "PTR", 
+                "request": "1.56.168.192.in-addr.arpa", 
+                "answers": []
+            }, 
+            {
+                "type": "A", 
+                "request": "dns.msftncsi.com", 
+                "answers": [
+                    {
+                        "data": "131.107.255.255", 
+                        "type": "A"
+                    }
+                ]
+            }, 
+            {
+                "type": "A", 
+                "request": "teredo.ipv6.microsoft.com", 
+                "answers": []
+            }
+        ], 
+        "http_ex": [], 
+        "domains": [
+            {
+                "ip": "135.233.45.220", 
+                "domain": "watson.microsoft.com"
+            }, 
+            {
+                "ip": "", 
+                "domain": "teredo.ipv6.microsoft.com"
+            }, 
+            {
+                "ip": "131.107.255.255", 
+                "domain": "dns.msftncsi.com"
+            }
+        ], 
+        "dead_hosts": [
+            [
+                "135.233.45.220", 
+                80
+            ]
+        ], 
+        "sorted_pcap_sha256": "d71cd1430b537b48dc71092ba4a3d68502c8c63317a005a3caac0e2c013b14d6", 
+        "irc": [], 
+        "https_ex": []
+    }, 
+    "static": {
+        "pdb_path": null, 
+        "pe_imports": [
+            {
+                "imports": [
+                    {
+                        "name": "lstrcmpiW", 
+                        "address": "0x40d008"
+                    }, 
+                    {
+                        "name": "lstrlenW", 
+                        "address": "0x40d00c"
+                    }, 
+                    {
+                        "name": "VerSetConditionMask", 
+                        "address": "0x40d010"
+                    }, 
+                    {
+                        "name": "VerifyVersionInfoW", 
+                        "address": "0x40d014"
+                    }, 
+                    {
+                        "name": "WaitForSingleObject", 
+                        "address": "0x40d018"
+                    }, 
+                    {
+                        "name": "SetThreadPriority", 
+                        "address": "0x40d01c"
+                    }, 
+                    {
+                        "name": "GetCurrentProcessId", 
+                        "address": "0x40d020"
+                    }, 
+                    {
+                        "name": "GetCurrentThreadId", 
+                        "address": "0x40d024"
+                    }, 
+                    {
+                        "name": "OpenThread", 
+                        "address": "0x40d028"
+                    }, 
+                    {
+                        "name": "Thread32First", 
+                        "address": "0x40d02c"
+                    }, 
+                    {
+                        "name": "Thread32Next", 
+                        "address": "0x40d030"
+                    }, 
+                    {
+                        "name": "CloseHandle", 
+                        "address": "0x40d034"
+                    }
+                ], 
+                "dll": "KERNEL32.dll"
+            }, 
+            {
+                "imports": [
+                    {
+                        "name": "SysFreeString", 
+                        "address": "0x40d03c"
+                    }, 
+                    {
+                        "name": "SysAllocString", 
+                        "address": "0x40d040"
+                    }, 
+                    {
+                        "name": "VariantClear", 
+                        "address": "0x40d044"
+                    }, 
+                    {
+                        "name": "VariantInit", 
+                        "address": "0x40d048"
+                    }
+                ], 
+                "dll": "OLEAUT32.dll"
+            }, 
+            {
+                "imports": [
+                    {
+                        "name": "SetThreadToken", 
+                        "address": "0x40d000"
+                    }
+                ], 
+                "dll": "ADVAPI32.dll"
+            }
+        ], 
+        "peid_signatures": null, 
+        "keys": [], 
+        "signature": [], 
+        "pe_timestamp": "2021-09-13 23:04:16", 
+        "pe_exports": [], 
+        "imported_dll_count": 3, 
+        "pe_imphash": "eb68d746c420bd3a83ab3b0473d926ae", 
+        "pe_resources": [], 
+        "pe_versioninfo": [], 
+        "pe_sections": [
+            {
+                "size_of_data": "0x0000b400", 
+                "virtual_address": "0x00001000", 
+                "entropy": 6.55875264897042, 
+                "name": ".text", 
+                "virtual_size": "0x0000b364"
+            }, 
+            {
+                "size_of_data": "0x00003000", 
+                "virtual_address": "0x0000d000", 
+                "entropy": 7.69886879351562, 
+                "name": ".rdata", 
+                "virtual_size": "0x00002e52"
+            }, 
+            {
+                "size_of_data": "0x00008000", 
+                "virtual_address": "0x00010000", 
+                "entropy": 4.2020379317801995, 
+                "name": ".data", 
+                "virtual_size": "0x00008450"
+            }, 
+            {
+                "size_of_data": "0x00000800", 
+                "virtual_address": "0x00019000", 
+                "entropy": 6.057721642246509, 
+                "name": ".reloc", 
+                "virtual_size": "0x000006a0"
+            }
+        ]
+    }, 
+    "debug": {
+        "action": [], 
+        "dbgview": [], 
+        "errors": [], 
+        "log": [
+            "2026-04-09 01:56:35,015 [analyzer] DEBUG: Starting analyzer from: C:\\tmpqalvzz\n", 
+            "2026-04-09 01:56:35,030 [analyzer] DEBUG: Pipe server name: \\??\\PIPE\\MwHQthqjIuFUYKkUlnLWrpb\n", 
+            "2026-04-09 01:56:35,030 [analyzer] DEBUG: Log pipe server name: \\??\\PIPE\\NKKbYkKjumwCtIKdEgFXXx\n", 
+            "2026-04-09 01:56:36,200 [analyzer] DEBUG: Started auxiliary module DbgView\n", 
+            "2026-04-09 01:56:42,628 [analyzer] DEBUG: Started auxiliary module Disguise\n", 
+            "2026-04-09 01:56:43,065 [analyzer] DEBUG: Started auxiliary module DumpTLSMasterSecrets\n", 
+            "2026-04-09 01:56:43,079 [analyzer] DEBUG: Started auxiliary module Human\n", 
+            "2026-04-09 01:56:43,079 [analyzer] DEBUG: Started auxiliary module InstallCertificate\n", 
+            "2026-04-09 01:56:43,095 [analyzer] DEBUG: Started auxiliary module Reboot\n", 
+            "2026-04-09 01:56:43,391 [analyzer] DEBUG: Started auxiliary module RecentFiles\n", 
+            "2026-04-09 01:56:43,391 [analyzer] DEBUG: Started auxiliary module Screenshots\n", 
+            "2026-04-09 01:56:43,391 [modules.auxiliary.screenshots] INFO: Python Image Library (either PIL or Pillow) is not installed, screenshots are disabled.\n", 
+            "2026-04-09 01:56:43,391 [analyzer] DEBUG: Started auxiliary module LoadZer0m0n\n", 
+            "2026-04-09 01:56:44,109 [lib.api.process] INFO: Successfully executed process from path u'C:\\\\Users\\\\user\\\\AppData\\\\Local\\\\Temp\\\\project.exe' with arguments '' and pid 2920\n", 
+            "2026-04-09 01:58:37,834 [modules.auxiliary.human] INFO: Found button u'Check online for a solution and close the program', clicking it\n", 
+            "2026-04-09 01:58:43,415 [analyzer] INFO: Analysis timeout hit, terminating analysis.\n", 
+            "2026-04-09 01:58:54,799 [lib.common.results] ERROR: Exception uploading file 'c:\\\\users\\\\user\\\\appdata\\\\local\\\\temp\\\\tmpl9fv3z' to host: Config instance has no attribute 'ip'\n", 
+            "2026-04-09 01:58:54,861 [lib.api.process] INFO: Memory dump of process with pid 2920 completed\n", 
+            "2026-04-09 01:58:54,913 [analyzer] INFO: Analysis completed.\n"
+        ], 
+        "cuckoo": [
+            "2026-04-09 01:56:36,246 [cuckoo.core.scheduler] INFO: Task #42: acquired machine win7 (label=win7)\n", 
+            "2026-04-09 01:56:36,246 [cuckoo.core.resultserver] DEBUG: Now tracking machine 192.168.56.103 for task #42\n", 
+            "2026-04-09 01:56:36,246 [cuckoo.core.plugins] DEBUG: Started auxiliary module: Replay\n", 
+            "2026-04-09 01:56:36,252 [cuckoo.auxiliary.sniffer] INFO: Started sniffer with PID 232239 (interface=vboxnet0, host=192.168.56.103)\n", 
+            "2026-04-09 01:56:36,253 [cuckoo.core.plugins] DEBUG: Started auxiliary module: Sniffer\n", 
+            "2026-04-09 01:56:36,282 [cuckoo.machinery.virtualbox] DEBUG: Starting vm win7\n", 
+            "2026-04-09 01:56:36,409 [cuckoo.machinery.virtualbox] DEBUG: Restoring virtual machine win7 to Snapshot1\n", 
+            "2026-04-09 01:56:39,214 [cuckoo.core.guest] INFO: Starting analysis #42 on guest (id=win7, ip=192.168.56.103)\n", 
+            "2026-04-09 01:56:40,217 [cuckoo.core.guest] DEBUG: win7: not ready yet\n", 
+            "2026-04-09 01:56:41,221 [cuckoo.core.guest] DEBUG: win7: not ready yet\n", 
+            "2026-04-09 01:56:42,224 [cuckoo.core.guest] DEBUG: win7: not ready yet\n", 
+            "2026-04-09 01:56:42,272 [cuckoo.core.guest] DEBUG: win7: not ready yet\n", 
+            "2026-04-09 01:56:48,119 [cuckoo.core.guest] INFO: Guest is running Cuckoo Agent 0.10 (id=win7, ip=192.168.56.103)\n", 
+            "2026-04-09 01:56:59,756 [cuckoo.core.guest] DEBUG: Uploading analyzer to guest (id=win7, ip=192.168.56.103, monitor=latest, size=3884763)\n", 
+            "2026-04-09 01:57:19,011 [cuckoo.core.resultserver] DEBUG: Task #42: live log analysis.log initialized.\n", 
+            "2026-04-09 01:57:50,964 [cuckoo.core.guest] DEBUG: win7: analysis #42 still processing\n", 
+            "2026-04-09 01:58:18,661 [cuckoo.core.guest] DEBUG: win7: analysis #42 still processing\n", 
+            "2026-04-09 01:58:24,668 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 01:58:47,640 [cuckoo.core.guest] DEBUG: win7: analysis #42 still processing\n", 
+            "2026-04-09 01:58:59,470 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 01:59:11,097 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 01:59:17,109 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 01:59:17,111 [cuckoo.core.guest] DEBUG: win7: analysis #42 still processing\n", 
+            "2026-04-09 01:59:28,871 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 01:59:40,583 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 01:59:46,594 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 01:59:46,597 [cuckoo.core.guest] DEBUG: win7: analysis #42 still processing\n", 
+            "2026-04-09 01:59:52,605 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 01:59:58,616 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 02:00:04,626 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 02:00:07,084 [cuckoo.core.resultserver] DEBUG: Task #42 had connection reset for <Context for LOG>\n", 
+            "2026-04-09 02:00:10,637 [cuckoo.core.guest] ERROR: Virtual machine /status failed. HTTPConnectionPool(host='192.168.56.103', port=8000): Read timed out. (read timeout=5)\n", 
+            "2026-04-09 02:00:16,179 [cuckoo.core.guest] INFO: win7: analysis completed successfully\n", 
+            "2026-04-09 02:00:16,235 [cuckoo.core.plugins] DEBUG: Stopped auxiliary module: Replay\n", 
+            "2026-04-09 02:00:16,281 [cuckoo.core.plugins] DEBUG: Stopped auxi"
+        ]
+    }, 
+    "strings": [
+        "!This HKMU DDoS on 6 Juneun in DOS mode.", 
+        "`.rdata", 
+        "@.data", 
+        ".reloc", 
+        "PSh4bA", 
+        "u0j Wh", 
+        "tJj.Xf", 
+        "VVVVVPQ", 
+        "t8VVVh", 
+        "VVVVVWQ", 
+        "QQQQQQQP", 
+        "jZf@Yf", 
+        "XSVWj\"", 
+        "SVu:W3", 
+        "SSSSSSSSj", 
+        "YY_^[]", 
+        "YYt@hx", 
+        "OH_^[]", 
+        "3^83^`3", 
+        "3F(3FP3Fx3", 
+        "3N,3NT3N|3", 
+        "3V<3Vd3", 
+        "~ 3~H3~p3", 
+        "3^@3^h3", 
+        "3F03FX3", 
+        "3N43N\\3", 
+        "3VD3Vl3", 
+        "^$3^L3^t3", 
+        "cV-D\u001f1$N1[", 
+        "3E\\ /XGFQ", 
+        "*12WOB", 
+        "9QB:`PG", 
+        ">B/7G04V/;*>H+)2", 
+        "\"H99]a", 
+        "R7QWZ^-", 
+        "\\E-,X&a", 
+        "&@.*4SD", 
+        ".'b]_ZU\u001f8", 
+        ".EB'7[T4J", 
+        "J(a49IKR99>P", 
+        "[C<FY9,A1^791<4", 
+        "D+YXJ,$ZVB%H-b*", 
+        "expand 32-byte kexpand 16-byte k", 
+        "=j&&LZ66lA??~", 
+        "}{))R>", 
+        "f\"\"D~**T", 
+        "V22dN::t", 
+        "o%%Jr..\\$", 
+        "&&Lj66lZ??~A", 
+        "99rKJJ", 
+        "==zGdd", 
+        "\"\"Df**T~", 
+        ";22dV::tN", 
+        "$$Hl\\\\", 
+        "C77nYmm", 
+        "%%Jo..\\r", 
+        "\u001f\u001f>!KK", 
+        "55j_WW", 
+        "&Lj&6lZ6?~A?", 
+        "~=zG=d", 
+        "\"Df\"*T~*", 
+        "2dV2:tN:", 
+        "x%Jo%.\\r.", 
+        "t\u001f>!\u001fK", 
+        "a5j_5W", 
+        "ggV}++", 
+        "Lj&&lZ66~A??", 
+        "bS11*?", 
+        "Xt,,4.", 
+        "RRvM;;", 
+        "MMfU33", 
+        "PPxD<<%", 
+        "Bc!! 0", 
+        "~~zG==", 
+        "Df\"\"T~**;", 
+        "dV22tN::", 
+        "xxJo%%\\r..8$", 
+        "tt>!\u001f\u001f", 
+        "pp|B>>q", 
+        "aaj_55", 
+        "UUPx((", 
+        "cccc||||wwww{{{{", 
+        "kkkkoooo", 
+        "gggg++++", 
+        "YYYYGGGG", 
+        "&&&&6666????", 
+        "nnnnZZZZ", 
+        "RRRR;;;;", 
+        "[[[[jjjj", 
+        "9999JJJJLLLLXXXX", 
+        "CCCCMMMM3333", 
+        "PPPP<<<<", 
+        "~~~~====dddd]]]]", 
+        "ssss````", 
+        "\"\"\"\"****", 
+        "2222::::", 
+        "$$$$\\\\\\\\", 
+        "7777mmmm", 
+        "llllVVVV", 
+        "eeeezzzz", 
+        "xxxx%%%%....", 
+        "tttt\u001f\u001f\u001f\u001fKKKK", 
+        "pppp>>>>", 
+        "ffffHHHH", 
+        "aaaa5555WWWW", 
+        "UUUU((((", 
+        "BBBBhhhhAAAA", 
+        "='9-6d", 
+        "_jbF~T", 
+        "11#?*0", 
+        ",4$8_@", 
+        "t\\lHBW", 
+        "QPeA~S", 
+        ">4$8,@", 
+        "p\\lHtW", 
+        "+HpXhE", 
+        "T[$:.6", 
+        "00006666", 
+        "CCCCDDDD", 
+        "TTTT{{{{", 
+        "####====", 
+        "ffff((((", 
+        "vvvv[[[[", 
+        "IIIImmmm", 
+        "%%%%rrrr", 
+        "]]]]eeee", 
+        "llllppppHHHHPPPP", 
+        "FFFFWWWW", 
+        "kkkk::::", 
+        "AAAAOOOOgggg", 
+        "tttt\"\"\"\"", 
+        "nnnnGGGG", 
+        "VVVV>>>>KKKK", 
+        "yyyy    ", 
+        "YYYY''''", 
+        "____````QQQQ", 
+        ";;;;MMMM", 
+        "ccccUUUU!!!!", 
+        "CloseHandle", 
+        "WaitForSingleObject", 
+        "lstrcmpiW", 
+        "lstrlenW", 
+        "VerSetConditionMask", 
+        "VerifyVersionInfoW", 
+        "SetThreadPriority", 
+        "GetCurrentProcessId", 
+        "GetCurrentThreadId", 
+        "OpenThread", 
+        "Thread32First", 
+        "Thread32Next", 
+        "KERNEL32.dll", 
+        "OLEAUT32.dll", 
+        "SetThreadToken", 
+        "ADVAPI32.dll", 
+        "NGdg7FdFABnUiCP1kovFN75uMyo929Qd\\", 
+        "1L:89b/UK", 
+        "T:5dZA", 
+        "}@mp>d", 
+        "r/`YK<", 
+        "gJ|_(]g", 
+        "b_>3iW", 
+        "!B.mn|h", 
+        "{eblgsN", 
+        "Aa`i++", 
+        "Z[D:H#~", 
+        "TK|:shk", 
+        ",]*Qw`V", 
+        "/p[tEB'6", 
+        ">Yat y", 
+        "^uq@E7-", 
+        "h'9~R@", 
+        "}0cT}v", 
+        "xXOZ[3", 
+        "}Uu1YY", 
+        "JS=k\u001fu", 
+        "G0Z0m0", 
+        "2)2D2[2v2", 
+        "4 4(40484@4H4P4", 
+        "5#5=5Z5t5", 
+        "7+7A7y7", 
+        "7,8@8J8]8g8q8", 
+        ":$:::K:~:", 
+        ";#;,;A;F;W;d;w;", 
+        "0!0H0P0^0", 
+        "1\u001f111>1J1s1", 
+        "1Z3g3t3", 
+        "4\"4E475", 
+        "5\"6=6g6", 
+        "787Y7{7", 
+        "7#8-878A8K8U8_8", 
+        "9\"9<9O9Z9`9z9", 
+        ":5;f;k;q;", 
+        "5-5b5s5", 
+        ":&:,:6:S:k:", 
+        ";$;f;x;", 
+        "<U<o<x<", 
+        "=@=N=p=z=", 
+        "> >%>*>", 
+        "223L3]3|3", 
+        "374V4v4", 
+        "5-6B6Y6l6x6", 
+        "8(8I8f8t8", 
+        "8Z9k9v9", 
+        "0-020<0[0o0{0", 
+        "1=2X2t2y2", 
+        "3=3S3z3", 
+        "6!6+616}6", 
+        "6 7&7J7U7`7", 
+        "8$9W9~9", 
+        "5?5k5r5", 
+        "7e8j8z8", 
+        "9%:V:V;`;g;n;u;|;", 
+        ">#>.>=>v>", 
+        "?>?R?l?{?", 
+        "5@5J5c5~5", 
+        "6\u001f7O7u7", 
+        "3(323O3V3c3p3", 
+        "3!4+474D4a4h4u4", 
+        "5\"5,5F5P5]5j5", 
+        "6.6A6V6", 
+        "7\"7L7b7v7", 
+        "7@8W8k8w8", 
+        ":\":.:^:", 
+        ";D;U;e;t;", 
+        "D00262r2", 
+        "d4h4l4p4t4x4", 
+        "TargetInstance", 
+        "__CLASS", 
+        "Win32_Service", 
+        "Running", 
+        "GetOwner", 
+        "Domain", 
+        "Win32_Process", 
+        "__PATH", 
+        "ntuser", 
+        "ServicesActive", 
+        "Terminate", 
+        "Reason", 
+        "StopService", 
+        "__ProviderArchitecture"
+    ], 
+    "metadata": {
+        "output": {
+            "pcap": {
+                "basename": "dump.pcap", 
+                "sha256": "fcbe7246772d76c694fecc07d310341cd4bb3c34ad5ce93d53179bef805f13f3", 
+                "dirname": ""
+            }
+        }
+    }
+}
